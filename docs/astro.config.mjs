@@ -1,0 +1,56 @@
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+
+export default defineConfig({
+  outDir: './dist',
+  integrations: [
+    starlight({
+      title: 'Българска Кухня',
+      description: 'Колекция от 378 рецепти на Асия Докторова',
+      favicon: '/favicon.ico',
+      social: [],
+      customCss: ['./src/styles/custom.css'],
+      components: {
+        Footer: './src/components/Footer.astro',
+        Header: './src/components/Header.astro',
+        Hero: './src/components/Hero.astro',
+        MarkdownContent: './src/components/MarkdownContent.astro',
+        Sidebar: './src/components/Sidebar.astro',
+      },
+      lastUpdated: false,
+      pagination: false,
+      sidebar: [
+        {
+          label: 'Десерти',
+          collapsed: true,
+          items: [{ autogenerate: { directory: 'deserti', collapsed: true } }],
+        },
+        {
+          label: 'Хлебни изделия',
+          collapsed: true,
+          items: [{ autogenerate: { directory: 'hlebni-izdeliya', collapsed: true } }],
+        },
+        {
+          label: 'Основни ястия',
+          collapsed: true,
+          items: [{ autogenerate: { directory: 'osnovni-yastiya', collapsed: true } }],
+        },
+        {
+          label: 'Салати',
+          collapsed: true,
+          items: [{ autogenerate: { directory: 'salati', collapsed: true } }],
+        },
+        {
+          label: 'Супи',
+          collapsed: true,
+          items: [{ autogenerate: { directory: 'supi', collapsed: true } }],
+        },
+        {
+          label: 'Напитки',
+          collapsed: true,
+          items: [{ autogenerate: { directory: 'napitki', collapsed: true } }],
+        },
+      ],
+    }),
+  ],
+});

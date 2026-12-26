@@ -1,0 +1,217 @@
+---
+import { getCollection } from 'astro:content';
+
+const { section } = Astro.props;
+
+const allEntries = await getCollection('docs');
+
+const sectionEntries = allEntries
+  .filter(entry => {
+    const parts = entry.id.split('/');
+    return (
+      parts[0] === section &&
+      parts.length >= 2 &&
+      !(parts.length === 2 && (parts[1] === 'index.md' || parts[1] === 'index.mdx'))
+    );
+  })
+  .sort((a, b) => {
+    const orderA = a.data.sidebar?.order ?? 999;
+    const orderB = b.data.sidebar?.order ?? 999;
+    if (orderA !== orderB) return orderA - orderB;
+    return (a.data.title ?? '').localeCompare(b.data.title ?? '', 'bg');
+  });
+
+const groups = new Map<string, typeof sectionEntries>();
+for (const entry of sectionEntries) {
+  const parts = entry.id.split('/');
+  const subdir = parts.length > 2 ? parts[1] : null;
+  const key = subdir ?? '__root__';
+  if (!groups.has(key)) groups.set(key, []);
+  groups.get(key)!.push(entry);
+}
+
+function toSlug(id: string) {
+  return id.replace(/\.(md|mdx)$/, '');
+}
+
+const SUBDIR_LABELS: Record<string, string> = {
+  'biskviti-i-sladki':          'Бисквити и сладки',
+  'chiyzkeykove':                'Чийзкейкове',
+  'drugi-deserti':              'Други десерти',
+  'keksove-i-mafini':           'Кексове и мъфини',
+  'payove-i-tartove':           'Пайове и тартове',
+  'torti':                      'Торти',
+  'banitsi-i-soleni-testeni':   'Баници и солени теста',
+  'pitki-i-hlyab':              'Питки и хляб',
+  'zakuski':                    'Закуски',
+  'alkoholni-napitki':          'Алкохолни напитки',
+  'bezalkoholni-napitki':       'Безалкохолни напитки',
+  'bezmesni-yastiya':           'Безмесни ястия',
+  'garnituri-i-razyadki':       'Гарнитури и разядки',
+  'karantiya-i-drobove':        'Карантия и дробове',
+  'pasta-i-oriz':               'Паста и ориз',
+  'riba-i-morski-darove':       'Риба и морски дарове',
+  'teleshko-i-divech':          'Телешко и дивеч',
+  'yastiya-s-kayma':            'Ястия с кайма',
+  'yastiya-s-pileshko-meso':    'Ястия с пилешко',
+  'yastiya-sas-svinsko-meso':   'Ястия със свинско',
+  'bezmesni-supi':              'Безмесни супи',
+  'mesni-supi':                 'Месни супи',
+};
+
+function humanize(slug: string) {
+  return SUBDIR_LABELS[slug] ?? slug.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+}
+
+let globalIndex = 0;
+const entriesWithClass = sectionEntries.map(entry => {
+  const cls = `card-${(globalIndex % 4) + 1}`;
+  globalIndex++;
+  return { entry, cls };
+});
+
+const groupsWithClass = new Map<string, Array<{ entry: (typeof sectionEntries)[0]; cls: string }>>();
+for (const { entry, cls } of entriesWithClass) {
+  const parts = entry.id.split('/');
+  const subdir = parts.length > 2 ? parts[1] : null;
+  const key = subdir ?? '__root__';
+  if (!groupsWithClass.has(key)) groupsWithClass.set(key, []);
+  groupsWithClass.get(key)!.push({ entry, cls });
+}
+---
+
+<div class="section-index">
+  {[...groupsWithClass.entries()].map(([groupKey, items]) => (
+    <div class="group">
+      {groupKey !== '__root__' && (
+        <h2 class="group-heading">{humanize(groupKey)}</h2>
+      )}
+      <div class="card-grid">
+        {items.map(({ entry, cls }) => (
+          <a href={`/${toSlug(entry.id)}/`} class:list={['card', cls]}>
+            <div class="card-body">
+              <div class="card-title">{entry.data.title ?? entry.id}</div>
+              {entry.data.description && (
+                <div class="card-desc">{entry.data.description}</div>
+              )}
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  ))}
+</div>
+
+<style>
+  .card-1 { --accent: hsl(0, 72%, 50%);  --accent-bg: hsla(0, 72%, 50%, 0.08); }
+  .card-2 { --accent: hsl(42, 90%, 55%); --accent-bg: hsla(42, 90%, 55%, 0.08); }
+  .card-3 { --accent: hsl(42, 90%, 55%); --accent-bg: hsla(42, 90%, 55%, 0.08); }
+  .card-4 { --accent: hsl(0, 72%, 50%);  --accent-bg: hsla(0, 72%, 50%, 0.08); }
+
+  .section-index { margin-top: 1rem; }
+
+  .group { margin-bottom: 2.5rem; }
+
+  .group-heading {
+    font-size: var(--sl-text-base);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sl-color-accent);
+    border: none;
+    padding: 0 0 0.5rem;
+    margin: 0 0 1rem;
+    opacity: 0.75;
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1rem 1.125rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.03);
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s, background 0.15s, transform 0.15s, box-shadow 0.15s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: 0;
+    height: 2px;
+    background: var(--accent);
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+
+  .card:hover {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .card:hover::before { opacity: 1; }
+
+  :root[data-theme='light'] .card {
+    border-color: rgba(0, 0, 0, 0.08);
+    background: #ffffff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  }
+
+  :root[data-theme='light'] .card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-body { flex: 1; min-width: 0; }
+
+  .card-title {
+    font-weight: 600;
+    font-size: var(--sl-text-base);
+    color: var(--accent);
+    margin-bottom: 0.2rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .card-desc {
+    font-size: var(--sl-text-sm);
+    color: rgba(255, 255, 255, 0.55);
+    line-height: 1.45;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  :root[data-theme='light'] .card-desc { color: #666666; }
+
+  .card-arrow {
+    font-size: 1rem;
+    color: var(--accent);
+    opacity: 0;
+    transition: opacity 0.15s, transform 0.15s;
+    flex-shrink: 0;
+    transform: translateX(-4px);
+  }
+
+  .card:hover .card-arrow {
+    opacity: 1;
+    transform: translateX(0);
+  }
+</style>

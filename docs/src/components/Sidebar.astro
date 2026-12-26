@@ -1,0 +1,71 @@
+---
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro';
+import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro';
+
+const { sidebar } = Astro.locals.starlightRoute;
+---
+
+<SidebarPersister>
+  <SidebarSublist sublist={sidebar} />
+</SidebarPersister>
+
+<div class="md:sl-hidden">
+  <MobileMenuFooter />
+</div>
+
+<script>
+const GROUP_PATHS: Record<string, string> = {
+  'Десерти':          '/deserti/',
+  'Хлебни изделия':  '/hlebni-izdeliya/',
+  'Основни ястия':   '/osnovni-yastiya/',
+  'Салати':          '/salati/',
+  'Супи':            '/supi/',
+  'Напитки':         '/napitki/',
+};
+
+function patchSidebar() {
+  document.querySelectorAll('nav ul ul li > details > summary .large').forEach((el) => {
+    if (el.textContent) {
+      el.textContent = el.textContent.replace(/\b\w/g, c => c.toUpperCase());
+    }
+  });
+
+  const topLevelItems = document.querySelectorAll('nav .top-level > li > details > summary');
+  topLevelItems.forEach((summary) => {
+    const labelEl = summary.querySelector('.large');
+    if (!labelEl) return;
+    const label = labelEl.textContent?.trim() ?? '';
+    const path = GROUP_PATHS[label];
+    if (!path) return;
+    if (labelEl.tagName === 'A') return;
+
+    const link = document.createElement('a');
+    link.href = path;
+    link.className = labelEl.className + ' group-nav-link';
+    link.textContent = labelEl.textContent;
+
+    link.addEventListener('click', (e) => { e.stopPropagation(); });
+    labelEl.replaceWith(link);
+  });
+}
+
+document.addEventListener('DOMContentLoaded', patchSidebar);
+document.addEventListener('astro:page-load', patchSidebar);
+</script>
+
+<style is:global>
+  nav .top-level > li > details > summary .group-nav-link {
+    color: var(--sl-color-white);
+    text-decoration: none;
+    display: inline;
+    padding: 0;
+    border-radius: 0;
+    font-weight: 600;
+  }
+  nav .top-level > li > details > summary .group-nav-link:hover,
+  nav .top-level > li > details > summary .group-nav-link:focus {
+    color: var(--sl-color-text-accent);
+    text-decoration: underline;
+  }
+</style>
