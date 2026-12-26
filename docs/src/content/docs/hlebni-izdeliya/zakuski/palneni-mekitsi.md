@@ -2,6 +2,8 @@
 title: "Пълнени мекици"
 ---
 
+![Пълнени мекици](/images/palneni-mekitsi.png)
+
 ## Съставки
 
 - 700 гр. брашно
@@ -29,4 +31,4 @@ title: "Пълнени мекици"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

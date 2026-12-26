@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 
-const { section } = Astro.props;
+const { section, image, imageAlt } = Astro.props;
 
 const allEntries = await getCollection('docs');
 
@@ -56,7 +56,11 @@ const SUBDIR_LABELS: Record<string, string> = {
   'yastiya-s-pileshko-meso':    'Ястия с пилешко',
   'yastiya-sas-svinsko-meso':   'Ястия със свинско',
   'bezmesni-supi':              'Безмесни супи',
-  'mesni-supi':                 'Месни супи',
+  'pileshko':                   'Супи с пилешко',
+  'svinsko':                    'Супи със свинско',
+  'agneshko':                   'Супи с агнешко',
+  'teleshko':                   'Супи с телешко',
+  'riba':                       'Супи с риба',
 };
 
 function humanize(slug: string) {
@@ -81,10 +85,15 @@ for (const { entry, cls } of entriesWithClass) {
 ---
 
 <div class="section-index">
-  {[...groupsWithClass.entries()].map(([groupKey, items]) => (
+  {image && (
+    <div class="section-banner">
+      <img src={image} alt={imageAlt ?? ''} />
+    </div>
+  )}
+  {!image && [...groupsWithClass.entries()].map(([groupKey, items]) => (
     <div class="group">
       {groupKey !== '__root__' && (
-        <h2 class="group-heading">{humanize(groupKey)}</h2>
+        <div class="group-heading">{humanize(groupKey)}</div>
       )}
       <div class="card-grid">
         {items.map(({ entry, cls }) => (
@@ -110,6 +119,20 @@ for (const { entry, cls } of entriesWithClass) {
   .card-4 { --accent: hsl(0, 72%, 50%);  --accent-bg: hsla(0, 72%, 50%, 0.08); }
 
   .section-index { margin-top: 1rem; }
+
+  .section-banner {
+    width: 100%;
+    border-radius: 0.75rem;
+    overflow: hidden;
+  }
+
+  .section-banner img {
+    width: 100%;
+    height: clamp(260px, 55vh, 520px);
+    object-fit: cover;
+    display: block;
+    border-radius: 0.75rem;
+  }
 
   .group { margin-bottom: 2.5rem; }
 

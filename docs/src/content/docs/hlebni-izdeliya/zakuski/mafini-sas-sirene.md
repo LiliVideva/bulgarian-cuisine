@@ -2,6 +2,8 @@
 title: "Мъфини със сирене"
 ---
 
+![Мъфини със сирене](/images/mafini-sas-sirene.png)
+
 ## Съставки
 
 - 400 гр. брашно
@@ -23,4 +25,4 @@ title: "Мъфини със сирене"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

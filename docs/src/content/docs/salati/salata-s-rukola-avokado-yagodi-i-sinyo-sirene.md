@@ -2,6 +2,8 @@
 title: "Салата с рукола, авокадо, ягоди и синьо сирене"
 ---
 
+![Салата с рукола, авокадо, ягоди и синьо сирене](/images/salata-s-rukola-avokado-yagodi-i-sinyo-sirene.png)
+
 ## Съставки
 
 - 150 гр. микс зелени салати
@@ -25,4 +27,4 @@ title: "Салата с рукола, авокадо, ягоди и синьо �
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

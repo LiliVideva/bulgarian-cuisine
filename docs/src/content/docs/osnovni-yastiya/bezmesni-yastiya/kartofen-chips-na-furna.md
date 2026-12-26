@@ -2,6 +2,8 @@
 title: "Картофен чипс на фурна"
 ---
 
+![Картофен чипс на фурна](/images/kartofen-chips-na-furna.png)
+
 ## Съставки
 
 - 5 бр. картофи
@@ -18,4 +20,4 @@ title: "Картофен чипс на фурна"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

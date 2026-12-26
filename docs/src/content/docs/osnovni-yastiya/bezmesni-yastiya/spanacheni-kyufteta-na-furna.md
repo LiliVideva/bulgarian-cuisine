@@ -2,6 +2,8 @@
 title: "Спаначени кюфтета на фурна"
 ---
 
+![Спаначени кюфтета на фурна](/images/spanacheni-kyufteta-na-furna.png)
+
 ## Съставки
 
 - 1.200 кг. пресен спанак
@@ -36,4 +38,4 @@ title: "Спаначени кюфтета на фурна"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

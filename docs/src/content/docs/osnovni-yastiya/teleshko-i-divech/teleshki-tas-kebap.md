@@ -2,6 +2,8 @@
 title: "Телешки тас кебап"
 ---
 
+![Телешки тас кебап](/images/teleshki-tas-kebap.png)
+
 ## Съставки
 
 - 1 кг. телешко месо за готвене
@@ -36,4 +38,4 @@ title: "Телешки тас кебап"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

@@ -2,6 +2,8 @@
 title: "Кисело зеле с ориз"
 ---
 
+![Кисело зеле с ориз](/images/kiselo-zele-s-oriz.png)
+
 ## Съставки
 
 - 1.5 кг. кисело зеле
@@ -28,4 +30,4 @@ title: "Кисело зеле с ориз"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

@@ -6,7 +6,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Българска Кухня',
-      description: 'Колекция от 378 рецепти на Асия Докторова',
+      description: 'Рецепти, събрани от Лиляна Видева',
       favicon: '/favicon.ico',
       social: [],
       customCss: ['./src/styles/custom.css'],
@@ -39,6 +39,11 @@ export default defineConfig({
           label: 'Салати',
           collapsed: true,
           items: [{ autogenerate: { directory: 'salati', collapsed: true } }],
+        },
+        {
+          label: 'Разядки',
+          collapsed: true,
+          items: [{ autogenerate: { directory: 'razyadki', collapsed: true } }],
         },
         {
           label: 'Супи',

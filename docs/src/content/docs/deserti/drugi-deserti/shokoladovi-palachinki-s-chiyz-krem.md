@@ -2,6 +2,8 @@
 title: "Шоколадови палачинки с чийз крем"
 ---
 
+![Шоколадови палачинки с чийз крем](/images/shokoladovi-palachinki-s-chiyz-krem.png)
+
 ## Съставки
 
 За палачинките (блини):
@@ -44,4 +46,4 @@ title: "Шоколадови палачинки с чийз крем"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

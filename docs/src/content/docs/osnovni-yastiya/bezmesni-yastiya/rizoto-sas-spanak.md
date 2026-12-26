@@ -2,6 +2,8 @@
 title: "Ризото със спанак"
 ---
 
+![Ризото със спанак](/images/rizoto-sas-spanak.png)
+
 ## Съставки
 
 - 500 гр. ориз Арборио
@@ -29,4 +31,4 @@ title: "Ризото със спанак"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

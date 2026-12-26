@@ -2,6 +2,8 @@
 title: "Тиквички по гръцки"
 ---
 
+![Тиквички по гръцки](/images/tikvichki-po-gratski.png)
+
 ## Съставки
 
 - 2-3 бр. тиквички (малки и крехки)
@@ -30,4 +32,4 @@ title: "Тиквички по гръцки"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

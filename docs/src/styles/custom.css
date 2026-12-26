@@ -21,12 +21,26 @@
     hsl(20, 25%, 7%);
 }
 
+:root[data-theme='light'][data-has-hero] .page {
+  background:
+    linear-gradient(215deg, hsla(0, 72%, 42%, 0.07), transparent 40%),
+    radial-gradient(hsla(0, 72%, 42%, 0.05), transparent 40%)
+      no-repeat -60vw -40vh / 105vw 200vh,
+    radial-gradient(hsla(42, 90%, 55%, 0.1), transparent 65%)
+      no-repeat 50% calc(100% + 20rem) / 60rem 30rem,
+    hsl(30, 30%, 96%);
+}
+
 /* Frosted-glass header on splash */
 [data-has-hero] .page > header {
   border-bottom-color: transparent;
   background-color: rgba(0, 0, 0, 0.45);
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
+}
+
+:root[data-theme='light'][data-has-hero] .page > header {
+  background-color: rgba(255, 248, 240, 0.80);
 }
 
 /* ── Light mode accent ───────────────────────────────────────── */
@@ -51,6 +65,22 @@ header.header a {
 header.header starlight-theme-select label,
 header.header starlight-theme-select select {
   color: #fff8f0 !important;
+}
+
+/* ── Light mode header override ──────────────────────────────── */
+:root[data-theme='light'] header.header {
+  background-color: hsl(0, 50%, 97%);
+  border-bottom: 3px solid hsl(0, 65%, 40%);
+}
+
+:root[data-theme='light'] header.header .site-title,
+:root[data-theme='light'] header.header a {
+  color: hsl(0, 55%, 18%);
+}
+
+:root[data-theme='light'] header.header starlight-theme-select label,
+:root[data-theme='light'] header.header starlight-theme-select select {
+  color: hsl(0, 55%, 18%) !important;
 }
 
 @media (min-width: 50rem) {
@@ -121,7 +151,7 @@ header.header starlight-theme-select select {
 
 :root[data-theme='light'] .sl-markdown-content blockquote {
   background: hsla(42, 90%, 55%, 0.1);
-  color: var(--sl-color-gray-5);
+  color: var(--sl-color-gray-2);
 }
 
 /* ── Ingredient section styling ──────────────────────────────── */

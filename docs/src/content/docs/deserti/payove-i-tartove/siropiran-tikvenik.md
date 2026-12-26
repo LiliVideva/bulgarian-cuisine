@@ -2,6 +2,8 @@
 title: "Сиропиран тиквеник"
 ---
 
+![Сиропиран тиквеник](/images/siropiran-tikvenik.png)
+
 ## Съставки
 
 - 1.300 гр. тиква (неизчистена)
@@ -34,4 +36,4 @@ title: "Сиропиран тиквеник"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

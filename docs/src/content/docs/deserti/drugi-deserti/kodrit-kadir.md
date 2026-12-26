@@ -2,6 +2,8 @@
 title: "Кодрит Кадир"
 ---
 
+![Кодрит Кадир](/images/kodrit-kadir.png)
+
 Арабски сладкиш на основата на крем карамел с кексов блат. При печенето кексовото тесто изплува над крем карамела; при обръщане блатът остава отдолу, кремът върху него, а карамелът на върха се разтича и напоява блата.
 
 ## Съставки
@@ -38,4 +40,4 @@ title: "Кодрит Кадир"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

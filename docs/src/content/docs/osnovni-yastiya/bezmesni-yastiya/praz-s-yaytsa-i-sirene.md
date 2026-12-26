@@ -2,6 +2,8 @@
 title: "Праз с яйца и сирене"
 ---
 
+![Праз с яйца и сирене](/images/praz-s-yaytsa-i-sirene.png)
+
 ## Съставки
 
 - 1 връзка праз (около 9 стръка)
@@ -23,4 +25,4 @@ title: "Праз с яйца и сирене"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

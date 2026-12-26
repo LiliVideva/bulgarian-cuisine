@@ -2,6 +2,8 @@
 title: "Торта \"Червено кадифе\""
 ---
 
+![Торта Червено кадифе](/images/torta-cherveno-kadife.png)
+
 ## Съставки
 
 За блата:
@@ -44,4 +46,4 @@ title: "Торта \"Червено кадифе\""
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

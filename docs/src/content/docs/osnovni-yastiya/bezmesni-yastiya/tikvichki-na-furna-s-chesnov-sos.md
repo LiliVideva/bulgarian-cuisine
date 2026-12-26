@@ -2,6 +2,8 @@
 title: "Тиквички на фурна с чеснов сос"
 ---
 
+![Тиквички на фурна с чеснов сос](/images/tikvichki-na-furna-s-chesnov-sos.png)
+
 ## Съставки
 
 - 1 кг. тиквички (по-тънки)
@@ -34,4 +36,4 @@ title: "Тиквички на фурна с чеснов сос"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

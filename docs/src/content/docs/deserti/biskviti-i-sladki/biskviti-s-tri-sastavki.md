@@ -2,6 +2,8 @@
 title: "Бисквити с три съставки"
 ---
 
+![Бисквити с три съставки](/images/biskviti-s-tri-sastavki.png)
+
 ## Съставки
 
 - 4 бр. яйца (размер L)
@@ -21,4 +23,4 @@ title: "Бисквити с три съставки"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

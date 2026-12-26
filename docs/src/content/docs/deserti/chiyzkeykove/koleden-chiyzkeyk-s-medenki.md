@@ -2,6 +2,8 @@
 title: "Коледен чийзкейк с меденки"
 ---
 
+![Коледен чийзкейк с меденки](/images/koleden-chiyzkeyk-s-medenki.png)
+
 ## Съставки
 
 За основата:
@@ -38,4 +40,4 @@ title: "Коледен чийзкейк с меденки"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

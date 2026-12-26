@@ -2,6 +2,8 @@
 title: "Бургери с дърпано свинско и карамелизиран лук"
 ---
 
+![Бургери с дърпано свинско и карамелизиран лук](/images/burgeri-s-darpano-svinsko-i-karameliziran-luk.png)
+
 ## Съставки
 
 За свинското:
@@ -60,4 +62,4 @@ title: "Бургери с дърпано свинско и карамелизи�
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

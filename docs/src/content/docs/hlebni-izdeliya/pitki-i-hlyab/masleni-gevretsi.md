@@ -2,6 +2,8 @@
 title: "Маслени гевреци"
 ---
 
+![Маслени гевреци](/images/masleni-gevretsi.png)
+
 ## Съставки
 
 - 2 бр. яйца (белтъците в тестото, жълтъците за намазване)
@@ -40,4 +42,4 @@ title: "Маслени гевреци"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

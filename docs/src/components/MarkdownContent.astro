@@ -6,18 +6,18 @@ const isSplash = Astro.locals.starlightRoute?.entry.data.template === 'splash';
 {isSplash ? (
   <div class="splash-content">
     <div class="card-grid">
-      <a href="/deserti/" class="card card-1">
-        <div class="card-icon">🍰</div>
+      <a href="/supi/" class="card card-1">
+        <div class="card-icon">🍜</div>
         <div class="card-body">
-          <div class="card-title">Десерти</div>
-          <div class="card-desc">Торти, бисквити, чийзкейкове, кексове, пайове и още.</div>
+          <div class="card-title">Супи</div>
+          <div class="card-desc">Месни и постни супи — топли, сити и ароматни.</div>
         </div>
       </a>
-      <a href="/hlebni-izdeliya/" class="card card-2">
-        <div class="card-icon">🍞</div>
+      <a href="/salati/" class="card card-2">
+        <div class="card-icon">🥗</div>
         <div class="card-body">
-          <div class="card-title">Хлебни изделия</div>
-          <div class="card-desc">Питки, хляб, баници, закуски и солени теста.</div>
+          <div class="card-title">Салати</div>
+          <div class="card-desc">Пресни и мариновани салати за всеки повод.</div>
         </div>
       </a>
       <a href="/osnovni-yastiya/" class="card card-3">
@@ -27,18 +27,18 @@ const isSplash = Astro.locals.starlightRoute?.entry.data.template === 'splash';
           <div class="card-desc">Пилешко, свинско, телешко, риба, паста, безмесни.</div>
         </div>
       </a>
-      <a href="/salati/" class="card card-4">
-        <div class="card-icon">🥗</div>
+      <a href="/hlebni-izdeliya/" class="card card-4">
+        <div class="card-icon">🍞</div>
         <div class="card-body">
-          <div class="card-title">Салати</div>
-          <div class="card-desc">Пресни и мариновани салати за всеки повод.</div>
+          <div class="card-title">Хлебни изделия</div>
+          <div class="card-desc">Питки, хляб, баници, закуски и солени теста.</div>
         </div>
       </a>
-      <a href="/supi/" class="card card-1">
-        <div class="card-icon">🍜</div>
+      <a href="/deserti/" class="card card-1">
+        <div class="card-icon">🍰</div>
         <div class="card-body">
-          <div class="card-title">Супи</div>
-          <div class="card-desc">Месни и постни супи — топли, сити и ароматни.</div>
+          <div class="card-title">Десерти</div>
+          <div class="card-desc">Торти, бисквити, чийзкейкове, кексове, пайове и още.</div>
         </div>
       </a>
       <a href="/napitki/" class="card card-2">
@@ -48,9 +48,6 @@ const isSplash = Astro.locals.starlightRoute?.entry.data.template === 'splash';
           <div class="card-desc">Студени и топли напитки, безалкохолни и алкохолни.</div>
         </div>
       </a>
-    </div>
-    <div class="source-note">
-      Рецепти от <a href="https://www.instagram.com/asyadoktorovakitchen" target="_blank" rel="noopener">@asyadoktorovakitchen</a>
     </div>
   </div>
 ) : (
@@ -79,11 +76,7 @@ const isSplash = Astro.locals.starlightRoute?.entry.data.template === 'splash';
 
   @media (min-width: 50rem) {
     .card-grid {
-      --stagger: 1.25rem;
-      padding-bottom: var(--stagger);
-    }
-    .card-grid .card:nth-child(2n) {
-      transform: translateY(var(--stagger));
+      grid-template-columns: repeat(3, 1fr);
     }
   }
 
@@ -158,19 +151,4 @@ const isSplash = Astro.locals.starlightRoute?.entry.data.template === 'splash';
 
   :root[data-theme='light'] .card-title { color: #111111; }
   :root[data-theme='light'] .card-desc  { color: #555555; }
-
-  .source-note {
-    text-align: center;
-    font-size: var(--sl-text-sm);
-    color: rgba(255, 255, 255, 0.4);
-  }
-
-  :root[data-theme='light'] .source-note { color: #777777; }
-
-  .source-note a {
-    color: var(--sl-color-accent);
-    text-decoration: none;
-  }
-
-  .source-note a:hover { text-decoration: underline; }
 </style>

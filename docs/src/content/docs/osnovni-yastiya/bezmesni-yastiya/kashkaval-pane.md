@@ -2,6 +2,8 @@
 title: "Кашкавал пане"
 ---
 
+![Кашкавал пане](/images/kashkaval-pane.png)
+
 ## Съставки
 
 - 1 кг. кашкавал
@@ -21,4 +23,4 @@ title: "Кашкавал пане"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

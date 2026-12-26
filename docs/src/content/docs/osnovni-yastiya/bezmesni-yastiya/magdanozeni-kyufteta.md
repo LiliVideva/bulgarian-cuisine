@@ -2,6 +2,8 @@
 title: "Магданозени кюфтета"
 ---
 
+![Магданозени кюфтета](/images/magdanozeni-kyufteta.png)
+
 ## Съставки
 
 - 4-5 вр. магданоз (180 гр.)
@@ -37,4 +39,4 @@ title: "Магданозени кюфтета"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

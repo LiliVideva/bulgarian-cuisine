@@ -24,9 +24,47 @@ const GROUP_PATHS: Record<string, string> = {
   'Напитки':         '/napitki/',
 };
 
+const SUBDIR_LABELS: Record<string, string> = {
+  'biskviti-i-sladki':       'Бисквити и сладки',
+  'chiyzkeykove':             'Чийзкейкове',
+  'drugi-deserti':            'Други десерти',
+  'keksove-i-mafini':         'Кексове и мъфини',
+  'payove-i-tartove':         'Пайове и тартове',
+  'torti':                    'Торти',
+  'banitsi-i-soleni-testeni': 'Баници и солени теста',
+  'pitki-i-hlyab':            'Питки и хляб',
+  'zakuski':                  'Закуски',
+  'alkoholni-napitki':        'Алкохолни напитки',
+  'bezalkoholni-napitki':     'Безалкохолни напитки',
+  'bezmesni-yastiya':         'Безмесни ястия',
+  'garnituri-i-razyadki':     'Гарнитури и разядки',
+  'karantiya-i-drobove':      'Карантия и дробове',
+  'pasta-i-oriz':             'Паста и ориз',
+  'riba-i-morski-darove':     'Риба и морски дарове',
+  'teleshko-i-divech':        'Телешко и дивеч',
+  'yastiya-s-kayma':          'Ястия с кайма',
+  'yastiya-s-pileshko-meso':  'Ястия с пилешко',
+  'yastiya-sas-svinsko-meso': 'Ястия със свинско',
+  'bezmesni-supi':            'Безмесни супи',
+  'pileshko':                 'Супи с пилешко',
+  'svinsko':                  'Супи със свинско',
+  'agneshko':                 'Супи с агнешко',
+  'teleshko':                 'Супи с телешко',
+  'riba':                     'Супи с риба',
+};
+
+function slugify(text: string): string {
+  return text.toLowerCase().replace(/\s+/g, '-');
+}
+
 function patchSidebar() {
   document.querySelectorAll('nav ul ul li > details > summary .large').forEach((el) => {
-    if (el.textContent) {
+    if (!el.textContent) return;
+    const slug = slugify(el.textContent.trim());
+    const bg = SUBDIR_LABELS[slug];
+    if (bg) {
+      el.textContent = bg;
+    } else {
       el.textContent = el.textContent.replace(/\b\w/g, c => c.toUpperCase());
     }
   });

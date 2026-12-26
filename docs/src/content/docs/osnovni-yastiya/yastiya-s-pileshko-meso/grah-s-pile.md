@@ -2,6 +2,8 @@
 title: "Грах с пиле"
 ---
 
+![Грах с пиле](/images/grah-s-pile.png)
+
 ## Съставки
 
 - 1 цяло пиле (около 750 гр. сварено и обезкостено)
@@ -32,4 +34,4 @@ title: "Грах с пиле"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

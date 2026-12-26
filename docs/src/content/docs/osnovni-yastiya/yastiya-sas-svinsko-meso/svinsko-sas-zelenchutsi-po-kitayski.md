@@ -2,6 +2,8 @@
 title: "Свинско със зеленчуци по китайски"
 ---
 
+![Свинско със зеленчуци по китайски](/images/svinsko-sas-zelenchutsi-po-kitayski.png)
+
 ## Съставки
 
 - 1.200 кг. свинска плешка
@@ -34,4 +36,4 @@ title: "Свинско със зеленчуци по китайски"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

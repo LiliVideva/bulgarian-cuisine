@@ -2,6 +2,8 @@
 title: "Печена кокошка с картофи"
 ---
 
+![Печена кокошка с картофи](/images/pechena-kokoshka-s-kartofi.png)
+
 ## Съставки
 
 - 1 бр. кокошка
@@ -23,4 +25,4 @@ title: "Печена кокошка с картофи"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

@@ -2,6 +2,8 @@
 title: "Свинско с прясно зеле"
 ---
 
+![Свинско с прясно зеле](/images/svinsko-s-pryasno-zele.png)
+
 ## Съставки
 
 - 1 бр. зеле (1.500 кг.)
@@ -29,4 +31,4 @@ title: "Свинско с прясно зеле"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

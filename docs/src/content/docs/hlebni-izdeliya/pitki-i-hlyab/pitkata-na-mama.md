@@ -2,6 +2,8 @@
 title: "Питката на мама"
 ---
 
+![Питката на мама](/images/pitkata-na-mama.png)
+
 ## Съставки
 
 _(тава с диаметър 32 см.)_
@@ -36,4 +38,4 @@ _(тава с диаметър 32 см.)_
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

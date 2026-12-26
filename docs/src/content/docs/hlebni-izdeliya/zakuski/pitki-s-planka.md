@@ -2,6 +2,8 @@
 title: "Питки с плънка"
 ---
 
+![Питки с плънка](/images/pitki-s-planka.png)
+
 _(10 бр.)_
 
 ## Съставки
@@ -35,4 +37,4 @@ _(10 бр.)_
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

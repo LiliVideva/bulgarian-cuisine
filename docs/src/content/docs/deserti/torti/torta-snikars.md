@@ -2,6 +2,8 @@
 title: "Торта \"Сникърс\""
 ---
 
+![Торта Сникърс](/images/torta-snikars.png)
+
 ## Съставки
 
 За блатовете (форма 20 см.):
@@ -81,4 +83,4 @@ title: "Торта \"Сникърс\""
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

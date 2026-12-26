@@ -2,6 +2,8 @@
 title: "Скумрия на фурна с гръцки сос"
 ---
 
+![Скумрия на фурна с гръцки сос](/images/skumriya-na-furna-s-gratski-sos.png)
+
 ## Съставки
 
 - 4 бр. едра скумрия
@@ -36,4 +38,4 @@ title: "Скумрия на фурна с гръцки сос"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

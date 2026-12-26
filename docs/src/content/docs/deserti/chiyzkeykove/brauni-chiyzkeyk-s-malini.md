@@ -2,6 +2,8 @@
 title: "Брауни чийзкейк с малини"
 ---
 
+![Брауни чийзкейк с малини](/images/brauni-chiyzkeyk-s-malini.png)
+
 ## Съставки
 
 За браунито:
@@ -51,4 +53,4 @@ title: "Брауни чийзкейк с малини"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen

@@ -2,6 +2,8 @@
 title: "Свински език и сърца в гювеч"
 ---
 
+![Свински език и сърца в гювеч](/images/svinski-ezik-i-sartsa-v-gyuvech.png)
+
 ## Съставки
 
 - 2 кг. свински език
@@ -23,4 +25,4 @@ title: "Свински език и сърца в гювеч"
 
 ## Източник
 
-https://www.instagram.com/asyadoktorovakitchen?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==
+https://www.instagram.com/asyadoktorovakitchen
