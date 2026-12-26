@@ -2,6 +2,8 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
+  site: 'https://lilivideva.github.io',
+  base: '/bulgarian-cuisine',
   outDir: './dist',
   integrations: [
     starlight({
