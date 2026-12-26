@@ -1,6 +1,6 @@
 # Bulgarian Cuisine
 
-A collection of recipes gathered by Lilyana Videva.
+A collection of recipes gathered with love.
 
 ## Structure
 

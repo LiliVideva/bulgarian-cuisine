@@ -8,7 +8,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Българска Кухня',
-      description: 'Рецепти, събрани от Лиляна Видева',
+      description: 'Рецепти, събрани с любов',
       favicon: '/favicon.ico',
       social: [],
       customCss: ['./src/styles/custom.css'],
