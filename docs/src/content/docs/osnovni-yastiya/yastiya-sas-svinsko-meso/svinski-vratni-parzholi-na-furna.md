@@ -2,7 +2,7 @@
 title: "Свински вратни пържоли на фурна"
 ---
 
-![Свински вратни пържоли на фурна](/images/svinski-vratni-parzholi-na-furna.png)
+![Свински вратни пържоли на фурна](/bulgarian-cuisine/images/svinski-vratni-parzholi-na-furna.png)
 
 ## Съставки
 

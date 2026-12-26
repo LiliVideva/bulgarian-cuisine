@@ -2,7 +2,7 @@
 title: "Разядка с карамелизиран лук и крема сирене"
 ---
 
-![Разядка с карамелизиран лук и крема сирене](/images/razyadka-s-karameliziran-luk-i-krema-sirene.png)
+![Разядка с карамелизиран лук и крема сирене](/bulgarian-cuisine/images/razyadka-s-karameliziran-luk-i-krema-sirene.png)
 
 ## Съставки
 

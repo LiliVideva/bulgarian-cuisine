@@ -1,47 +1,55 @@
 ---
 import '@astrojs/starlight/style/markdown.css';
 const isSplash = Astro.locals.starlightRoute?.entry.data.template === 'splash';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 {isSplash ? (
   <div class="splash-content">
     <div class="card-grid">
-      <a href="/supi/" class="card card-1">
+      <a href={`${base}/supi/`} class="card card-1">
         <div class="card-icon">🍜</div>
         <div class="card-body">
           <div class="card-title">Супи</div>
           <div class="card-desc">Месни и постни супи — топли, сити и ароматни.</div>
         </div>
       </a>
-      <a href="/salati/" class="card card-2">
+      <a href={`${base}/salati/`} class="card card-2">
         <div class="card-icon">🥗</div>
         <div class="card-body">
           <div class="card-title">Салати</div>
           <div class="card-desc">Пресни и мариновани салати за всеки повод.</div>
         </div>
       </a>
-      <a href="/osnovni-yastiya/" class="card card-3">
+      <a href={`${base}/razyadki/`} class="card card-3">
+        <div class="card-icon">🫙</div>
+        <div class="card-body">
+          <div class="card-title">Разядки</div>
+          <div class="card-desc">Разядки, пасти и дипове за предястие.</div>
+        </div>
+      </a>
+      <a href={`${base}/osnovni-yastiya/`} class="card card-4">
         <div class="card-icon">🍲</div>
         <div class="card-body">
           <div class="card-title">Основни ястия</div>
           <div class="card-desc">Пилешко, свинско, телешко, риба, паста, безмесни.</div>
         </div>
       </a>
-      <a href="/hlebni-izdeliya/" class="card card-4">
+      <a href={`${base}/hlebni-izdeliya/`} class="card card-1">
         <div class="card-icon">🍞</div>
         <div class="card-body">
           <div class="card-title">Хлебни изделия</div>
           <div class="card-desc">Питки, хляб, баници, закуски и солени теста.</div>
         </div>
       </a>
-      <a href="/deserti/" class="card card-1">
+      <a href={`${base}/deserti/`} class="card card-2">
         <div class="card-icon">🍰</div>
         <div class="card-body">
           <div class="card-title">Десерти</div>
           <div class="card-desc">Торти, бисквити, чийзкейкове, кексове, пайове и още.</div>
         </div>
       </a>
-      <a href="/napitki/" class="card card-2">
+      <a href={`${base}/napitki/`} class="card card-3">
         <div class="card-icon">🥤</div>
         <div class="card-body">
           <div class="card-title">Напитки</div>

@@ -2,7 +2,7 @@
 title: "Салата с манго"
 ---
 
-![Салата с манго](/images/salata-s-mango.png)
+![Салата с манго](/bulgarian-cuisine/images/salata-s-mango.png)
 
 ## Съставки
 

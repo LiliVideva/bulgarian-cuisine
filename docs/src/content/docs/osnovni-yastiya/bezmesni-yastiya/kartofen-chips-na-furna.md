@@ -2,7 +2,7 @@
 title: "Картофен чипс на фурна"
 ---
 
-![Картофен чипс на фурна](/images/kartofen-chips-na-furna.png)
+![Картофен чипс на фурна](/bulgarian-cuisine/images/kartofen-chips-na-furna.png)
 
 ## Съставки
 

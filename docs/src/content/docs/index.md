@@ -7,10 +7,10 @@ hero:
   tagline: Рецепти, събрани с любов. Търси по категория или използвай търсачката.
   actions:
     - text: Разгледай рецептите
-      link: /deserti/
+      link: /bulgarian-cuisine/deserti/
       icon: right-arrow
       variant: primary
     - text: Разядки
-      link: /razyadki/
+      link: /bulgarian-cuisine/razyadki/
       variant: secondary
 ---

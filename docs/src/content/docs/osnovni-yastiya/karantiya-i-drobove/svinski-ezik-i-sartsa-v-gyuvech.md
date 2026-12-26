@@ -2,7 +2,7 @@
 title: "Свински език и сърца в гювеч"
 ---
 
-![Свински език и сърца в гювеч](/images/svinski-ezik-i-sartsa-v-gyuvech.png)
+![Свински език и сърца в гювеч](/bulgarian-cuisine/images/svinski-ezik-i-sartsa-v-gyuvech.png)
 
 ## Съставки
 

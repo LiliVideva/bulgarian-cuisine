@@ -2,7 +2,7 @@
 title: "Грах с пиле"
 ---
 
-![Грах с пиле](/images/grah-s-pile.png)
+![Грах с пиле](/bulgarian-cuisine/images/grah-s-pile.png)
 
 ## Съставки
 

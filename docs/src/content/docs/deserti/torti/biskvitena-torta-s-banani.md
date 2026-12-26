@@ -2,7 +2,7 @@
 title: "Бисквитена торта с банани"
 ---
 
-![Бисквитена торта с банани](/images/biskvitena-torta-s-banani.png)
+![Бисквитена торта с банани](/bulgarian-cuisine/images/biskvitena-torta-s-banani.png)
 
 ## Съставки
 

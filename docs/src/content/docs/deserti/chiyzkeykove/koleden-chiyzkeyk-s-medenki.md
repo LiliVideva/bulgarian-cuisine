@@ -2,7 +2,7 @@
 title: "Коледен чийзкейк с меденки"
 ---
 
-![Коледен чийзкейк с меденки](/images/koleden-chiyzkeyk-s-medenki.png)
+![Коледен чийзкейк с меденки](/bulgarian-cuisine/images/koleden-chiyzkeyk-s-medenki.png)
 
 ## Съставки
 

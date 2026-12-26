@@ -2,7 +2,7 @@
 title: "Тиквички на фурна с чеснов сос"
 ---
 
-![Тиквички на фурна с чеснов сос](/images/tikvichki-na-furna-s-chesnov-sos.png)
+![Тиквички на фурна с чеснов сос](/bulgarian-cuisine/images/tikvichki-na-furna-s-chesnov-sos.png)
 
 ## Съставки
 

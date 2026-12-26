@@ -2,7 +2,7 @@
 title: "Мъфини с локум"
 ---
 
-![Мъфини с локум](/images/mafini-s-lokum.png)
+![Мъфини с локум](/bulgarian-cuisine/images/mafini-s-lokum.png)
 
 ## Съставки
 

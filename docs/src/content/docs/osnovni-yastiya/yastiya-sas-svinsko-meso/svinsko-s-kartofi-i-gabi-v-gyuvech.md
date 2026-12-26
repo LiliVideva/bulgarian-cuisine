@@ -2,7 +2,7 @@
 title: "Свинско с картофи и гъби в гювеч"
 ---
 
-![Свинско с картофи и гъби в гювеч](/images/svinsko-s-kartofi-i-gabi-v-gyuvech.png)
+![Свинско с картофи и гъби в гювеч](/bulgarian-cuisine/images/svinsko-s-kartofi-i-gabi-v-gyuvech.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Питки с плънка"
 ---
 
-![Питки с плънка](/images/pitki-s-planka.png)
+![Питки с плънка](/bulgarian-cuisine/images/pitki-s-planka.png)
 
 _(10 бр.)_
 

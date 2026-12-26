@@ -2,7 +2,7 @@
 title: "Мини торти \"Павлова\""
 ---
 
-![Мини торти Павлова](/images/mini-torti-pavlova.png)
+![Мини торти Павлова](/bulgarian-cuisine/images/mini-torti-pavlova.png)
 
 ### За основата
 

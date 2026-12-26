@@ -2,7 +2,7 @@
 title: "Сиропиран тиквеник"
 ---
 
-![Сиропиран тиквеник](/images/siropiran-tikvenik.png)
+![Сиропиран тиквеник](/bulgarian-cuisine/images/siropiran-tikvenik.png)
 
 ## Съставки
 

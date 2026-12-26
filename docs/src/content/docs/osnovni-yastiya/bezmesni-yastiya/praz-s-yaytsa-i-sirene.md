@@ -2,7 +2,7 @@
 title: "Праз с яйца и сирене"
 ---
 
-![Праз с яйца и сирене](/images/praz-s-yaytsa-i-sirene.png)
+![Праз с яйца и сирене](/bulgarian-cuisine/images/praz-s-yaytsa-i-sirene.png)
 
 ## Съставки
 

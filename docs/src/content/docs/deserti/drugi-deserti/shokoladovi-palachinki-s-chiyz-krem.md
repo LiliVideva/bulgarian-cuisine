@@ -2,7 +2,7 @@
 title: "Шоколадови палачинки с чийз крем"
 ---
 
-![Шоколадови палачинки с чийз крем](/images/shokoladovi-palachinki-s-chiyz-krem.png)
+![Шоколадови палачинки с чийз крем](/bulgarian-cuisine/images/shokoladovi-palachinki-s-chiyz-krem.png)
 
 ## Съставки
 

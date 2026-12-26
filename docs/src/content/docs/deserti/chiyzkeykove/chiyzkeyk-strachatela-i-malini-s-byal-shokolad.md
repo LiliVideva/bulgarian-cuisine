@@ -2,7 +2,7 @@
 title: "Чийзкейк Страчатела и малини с бял шоколад"
 ---
 
-![Чийзкейк Страчатела и малини с бял шоколад](/images/chiyzkeyk-strachatela-i-malini-s-byal-shokolad.png)
+![Чийзкейк Страчатела и малини с бял шоколад](/bulgarian-cuisine/images/chiyzkeyk-strachatela-i-malini-s-byal-shokolad.png)
 
 ### За основата
 

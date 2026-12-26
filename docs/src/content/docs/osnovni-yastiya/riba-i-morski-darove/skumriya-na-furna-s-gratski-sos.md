@@ -2,7 +2,7 @@
 title: "Скумрия на фурна с гръцки сос"
 ---
 
-![Скумрия на фурна с гръцки сос](/images/skumriya-na-furna-s-gratski-sos.png)
+![Скумрия на фурна с гръцки сос](/bulgarian-cuisine/images/skumriya-na-furna-s-gratski-sos.png)
 
 ## Съставки
 

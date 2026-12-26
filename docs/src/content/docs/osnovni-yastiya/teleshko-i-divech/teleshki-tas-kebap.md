@@ -2,7 +2,7 @@
 title: "Телешки тас кебап"
 ---
 
-![Телешки тас кебап](/images/teleshki-tas-kebap.png)
+![Телешки тас кебап](/bulgarian-cuisine/images/teleshki-tas-kebap.png)
 
 ## Съставки
 

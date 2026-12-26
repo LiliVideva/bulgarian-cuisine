@@ -2,7 +2,7 @@
 title: "Пълнени мекици"
 ---
 
-![Пълнени мекици](/images/palneni-mekitsi.png)
+![Пълнени мекици](/bulgarian-cuisine/images/palneni-mekitsi.png)
 
 ## Съставки
 

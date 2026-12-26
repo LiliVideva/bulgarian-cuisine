@@ -2,7 +2,7 @@
 title: "Ризото със спанак"
 ---
 
-![Ризото със спанак](/images/rizoto-sas-spanak.png)
+![Ризото със спанак](/bulgarian-cuisine/images/rizoto-sas-spanak.png)
 
 ## Съставки
 

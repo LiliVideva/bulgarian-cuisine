@@ -2,7 +2,7 @@
 title: "Пчелна пита"
 ---
 
-![Пчелна пита](/images/pchelna-pita.png)
+![Пчелна пита](/bulgarian-cuisine/images/pchelna-pita.png)
 
 ## Съставки
 

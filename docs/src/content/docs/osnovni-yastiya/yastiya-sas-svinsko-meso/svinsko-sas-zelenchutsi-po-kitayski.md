@@ -2,7 +2,7 @@
 title: "Свинско със зеленчуци по китайски"
 ---
 
-![Свинско със зеленчуци по китайски](/images/svinsko-sas-zelenchutsi-po-kitayski.png)
+![Свинско със зеленчуци по китайски](/bulgarian-cuisine/images/svinsko-sas-zelenchutsi-po-kitayski.png)
 
 ## Съставки
 

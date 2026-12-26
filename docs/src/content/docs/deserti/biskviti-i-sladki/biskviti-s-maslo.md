@@ -2,7 +2,7 @@
 title: "Бисквити с масло"
 ---
 
-![Бисквити с масло](/images/biskviti-s-maslo.png)
+![Бисквити с масло](/bulgarian-cuisine/images/biskviti-s-maslo.png)
 
 ## Съставки
 
