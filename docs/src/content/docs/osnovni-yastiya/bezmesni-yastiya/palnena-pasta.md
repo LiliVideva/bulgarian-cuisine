@@ -2,6 +2,8 @@
 title: "Пълнена паста"
 ---
 
+![Пълнена паста](/bulgarian-cuisine/images/palnena-pasta.png)
+
 ## Съставки
 
 - 250 гр. паста подходяща за пълнене

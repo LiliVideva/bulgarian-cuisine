@@ -2,6 +2,8 @@
 title: "Паста с морски дарове"
 ---
 
+![Паста с морски дарове](/bulgarian-cuisine/images/pasta-s-morski-darove.png)
+
 ## Съставки
 
 - 500 гр. паста

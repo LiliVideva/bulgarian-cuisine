@@ -2,6 +2,8 @@
 title: "Осолена скумрия"
 ---
 
+![Осолена скумрия](/bulgarian-cuisine/images/osolena-skumriya.png)
+
 ## Съставки
 
 - 2 бр. едра скумрия

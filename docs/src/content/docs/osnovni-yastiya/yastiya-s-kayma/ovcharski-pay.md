@@ -2,6 +2,8 @@
 title: "Овчарски пай"
 ---
 
+![Овчарски пай](/bulgarian-cuisine/images/ovcharski-pay.png)
+
 ## Съставки
 
 За картофеното пюре:

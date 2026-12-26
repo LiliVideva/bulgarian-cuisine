@@ -2,6 +2,8 @@
 title: "Салата с ягоди и синьо сирене"
 ---
 
+![Салата с ягоди и синьо сирене](/bulgarian-cuisine/images/salata-s-yagodi-i-sinyo-sirene.png)
+
 ## Съставки
 
 - 150 гр. бейби спанак

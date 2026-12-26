@@ -2,6 +2,8 @@
 title: "Целувки"
 ---
 
+![Целувки](/bulgarian-cuisine/images/tseluvki.png)
+
 ## Съставки
 
 - 4 бр. белтъци (размер L)

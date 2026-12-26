@@ -2,6 +2,8 @@
 title: "Салата с Бри и авокадо"
 ---
 
+![Салата с Бри и авокадо](/bulgarian-cuisine/images/salata-s-bri-i-avokado.png)
+
 ## Съставки
 
 - 250 гр. италиански салатен микс

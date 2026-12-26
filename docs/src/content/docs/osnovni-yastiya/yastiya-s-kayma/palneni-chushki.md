@@ -2,6 +2,8 @@
 title: "Пълнени чушки"
 ---
 
+![Пълнени чушки](/bulgarian-cuisine/images/palneni-chushki.png)
+
 ## Съставки
 
 - 12 бр. големи червени чушки

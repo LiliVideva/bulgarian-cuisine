@@ -2,6 +2,8 @@
 title: "Пиле с пресни картофи в плик"
 ---
 
+![Пиле с пресни картофи в плик](/bulgarian-cuisine/images/pile-s-presni-kartofi-v-plik.png)
+
 ## Съставки
 
 - 1 бр. цяло пиле

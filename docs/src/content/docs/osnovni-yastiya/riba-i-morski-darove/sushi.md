@@ -2,6 +2,8 @@
 title: "Суши"
 ---
 
+![Суши](/bulgarian-cuisine/images/sushi.png)
+
 ## Съставки
 
 - 500 гр. ориз за суши

@@ -2,6 +2,8 @@
 title: "Наденица с картофи на фурна"
 ---
 
+![Наденица с картофи на фурна](/bulgarian-cuisine/images/nadenitsa-s-kartofi-na-furna.png)
+
 ## Съставки
 
 - 8 бр. сурова наденица

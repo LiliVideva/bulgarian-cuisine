@@ -2,6 +2,8 @@
 title: "Лазаня"
 ---
 
+![Лазаня](/bulgarian-cuisine/images/lazanya.png)
+
 ## Съставки
 
 - 1 кутия кори за лазаня (500 гр.)

@@ -2,6 +2,8 @@
 title: "Брауни"
 ---
 
+![Брауни](/bulgarian-cuisine/images/brauni.png)
+
 ## Съставки
 
 _(тава 20×20 см.)_

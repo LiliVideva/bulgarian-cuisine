@@ -2,6 +2,8 @@
 title: "Пилешки крилца с млечен сос"
 ---
 
+![Пилешки крилца с млечен сос](/bulgarian-cuisine/images/pileshki-kriltsa-s-mlechen-sos.png)
+
 ## Съставки
 
 - 2 кг. пилешки крилца

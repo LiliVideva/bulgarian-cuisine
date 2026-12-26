@@ -2,6 +2,8 @@
 title: "Мозък в масло"
 ---
 
+![Мозък в масло](/bulgarian-cuisine/images/mozak-v-maslo.png)
+
 ## Съставки
 
 - 1 кг. мозък

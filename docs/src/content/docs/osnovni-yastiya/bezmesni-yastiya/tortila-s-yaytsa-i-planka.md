@@ -2,6 +2,8 @@
 title: "Тортила с яйца и плънка"
 ---
 
+![Тортила с яйца и плънка](/bulgarian-cuisine/images/tortila-s-yaytsa-i-planka.png)
+
 ## Съставки
 
 - 3 бр. тортили

@@ -2,6 +2,8 @@
 title: "Пилешки крилца на фурна"
 ---
 
+![Пилешки крилца на фурна](/bulgarian-cuisine/images/pileshki-kriltsa-na-furna.png)
+
 ## Съставки
 
 - 2 кг. пилешки крилца

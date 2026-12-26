@@ -2,6 +2,8 @@
 title: "Лимонов крем"
 ---
 
+![Лимонов крем](/bulgarian-cuisine/images/limonov-krem.png)
+
 ## Съставки
 
 - 5 бр. лимони

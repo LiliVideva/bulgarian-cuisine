@@ -2,6 +2,8 @@
 title: "Рози от ябълки и бутертесто"
 ---
 
+![Рози от ябълки и бутертесто](/bulgarian-cuisine/images/rozi-ot-yabalki-i-butertesto.png)
+
 ## Съставки
 
 - 550 гр. бутертесто

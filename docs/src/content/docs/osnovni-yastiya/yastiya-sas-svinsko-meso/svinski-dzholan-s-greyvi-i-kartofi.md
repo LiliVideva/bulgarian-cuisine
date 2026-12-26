@@ -2,6 +2,8 @@
 title: "Свински джолан със сос грейви и картофи"
 ---
 
+![Свински джолан със сос грейви и картофи](/bulgarian-cuisine/images/svinski-dzholan-s-greyvi-i-kartofi.png)
+
 ## Съставки
 
 За джоланите:

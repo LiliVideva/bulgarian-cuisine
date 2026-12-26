@@ -2,6 +2,8 @@
 title: "Тиквеник"
 ---
 
+![Тиквеник](/bulgarian-cuisine/images/tikvenik.png)
+
 ## Съставки
 
 - 1 пак. фини кори за баница (500 гр.)

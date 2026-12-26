@@ -2,6 +2,8 @@
 title: "Витаминозна салата"
 ---
 
+![Витаминозна салата](/bulgarian-cuisine/images/vitaminozna-salata.png)
+
 ## Съставки
 
 - 2 бр. червено цвекло

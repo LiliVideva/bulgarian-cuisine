@@ -2,6 +2,8 @@
 title: "Зелен фасул с пилешко"
 ---
 
+![Зелен фасул с пилешко](/bulgarian-cuisine/images/zelen-fasul-s-pileshko.png)
+
 ## Съставки
 
 - 1.1 кг. зелен фасул

@@ -2,6 +2,8 @@
 title: "Гръцка салата"
 ---
 
+![Гръцка салата](/bulgarian-cuisine/images/gratska-salata.png)
+
 ## Съставки
 
 - 5 бр. розови домати

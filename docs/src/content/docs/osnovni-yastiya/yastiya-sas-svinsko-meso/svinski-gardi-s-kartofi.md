@@ -2,6 +2,8 @@
 title: "Свински гърди с картофи"
 ---
 
+![Свински гърди с картофи](/bulgarian-cuisine/images/svinski-gardi-s-kartofi.png)
+
 ## Съставки
 
 - 1.5 кг. свински гърди без кост

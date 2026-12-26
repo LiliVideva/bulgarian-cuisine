@@ -2,6 +2,8 @@
 title: "Салата \"Цезар\""
 ---
 
+![Салата "Цезар"](/bulgarian-cuisine/images/salata-tsezar.png)
+
 ## Съставки
 
 - 1 бр. айсберг

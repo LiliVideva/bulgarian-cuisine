@@ -10,7 +10,4 @@ hero:
       link: /bulgarian-cuisine/deserti/
       icon: right-arrow
       variant: primary
-    - text: Разядки
-      link: /bulgarian-cuisine/razyadki/
-      variant: secondary
 ---

@@ -2,6 +2,8 @@
 title: "Питки"
 ---
 
+![Питки](/bulgarian-cuisine/images/pitki.png)
+
 ## Съставки
 
 _(8 бр.)_

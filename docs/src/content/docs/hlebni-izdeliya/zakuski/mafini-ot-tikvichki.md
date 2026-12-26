@@ -2,6 +2,8 @@
 title: "Мъфини от тиквички"
 ---
 
+![Мъфини от тиквички](/bulgarian-cuisine/images/mafini-ot-tikvichki.png)
+
 ## Съставки
 
 - 2 бр. тиквички (700 гр.)

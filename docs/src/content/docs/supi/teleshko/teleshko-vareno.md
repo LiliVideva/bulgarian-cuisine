@@ -2,6 +2,8 @@
 title: "Телешко варено"
 ---
 
+![Телешко варено](/bulgarian-cuisine/images/teleshko-vareno.png)
+
 ## Съставки
 
 - 300 гр. телешко месо

@@ -2,6 +2,8 @@
 title: "Разядка с извара"
 ---
 
+![Разядка с извара](/bulgarian-cuisine/images/razyadka-s-izvara.png)
+
 ## Съставки
 
 - 1 кг. извара

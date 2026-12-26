@@ -2,6 +2,8 @@
 title: "Лятна салата с печени чушки"
 ---
 
+![Лятна салата с печени чушки](/bulgarian-cuisine/images/lyatna-salata-s-pecheni-chushki.png)
+
 ## Съставки
 
 - 3–4 бр. розови домати

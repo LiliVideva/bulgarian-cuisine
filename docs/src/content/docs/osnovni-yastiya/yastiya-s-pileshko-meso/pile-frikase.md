@@ -2,6 +2,8 @@
 title: "Пиле фрикасе"
 ---
 
+![Пиле фрикасе](/bulgarian-cuisine/images/pile-frikase.png)
+
 ## Съставки
 
 - 500 гр. пилешко месо (гърди или бут)

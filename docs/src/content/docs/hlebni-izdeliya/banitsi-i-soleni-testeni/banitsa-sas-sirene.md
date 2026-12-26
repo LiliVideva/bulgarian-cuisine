@@ -2,6 +2,8 @@
 title: "Баница със сирене"
 ---
 
+![Баница със сирене](/bulgarian-cuisine/images/banitsa-sas-sirene.png)
+
 ## Съставки
 
 _(кръгла форма 32 см.)_
