@@ -1,27 +1,25 @@
-# Българска Кухня
+# Bulgarian Cuisine
 
-Колекция от рецепти, събрани от Лиляна Видева.
+A collection of recipes gathered by Lilyana Videva.
 
-Сайтът е достъпен на: **https://lilivideva.github.io/bulgarian-cuisine/**
+## Structure
 
-## Структура
+Recipes are organized into the following categories:
 
-Рецептите са организирани в следните категории:
+- **Desserts** — cookies and sweets, pies and tarts, other desserts
+- **Bread** — bread, kozunak, pogacha, etc.
+- **Main dishes** — chicken, pork, beef, fish, vegetarian, etc.
+- **Salads**
+- **Appetizers**
+- **Soups**
+- **Drinks**
 
-- **Десерти** — бисквити и сладки, торти и кексове, други десерти
-- **Хлебни изделия** — хляб, козунаци, погачи и др.
-- **Основни ястия** — ястия с пилешко, свинско, телешко, риба, безмесни ястия и др.
-- **Салати**
-- **Разядки**
-- **Супи**
-- **Напитки**
+## Tech
 
-## Технологии
+- [Astro](https://astro.build/) + [Starlight](https://starlight.astro.build/) — static site
+- Deployed on [GitHub Pages](https://pages.github.com/)
 
-- [Astro](https://astro.build/) + [Starlight](https://starlight.astro.build/) — статичен сайт
-- Деплойнат на [GitHub Pages](https://pages.github.com/)
-
-## Локално стартиране
+## Run locally
 
 ```bash
 cd docs
