@@ -2,7 +2,7 @@
 title: "Пълнени чушки"
 ---
 
-![Пълнени чушки](/bulgarian-cuisine/images/palneni-chushki.png)
+![Пълнени чушки](/images/palneni-chushki.png)
 
 ## Съставки
 

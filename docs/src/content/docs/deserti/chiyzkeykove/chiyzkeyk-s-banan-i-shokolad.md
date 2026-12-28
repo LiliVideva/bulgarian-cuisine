@@ -2,7 +2,7 @@
 title: "Чийзкейк с банан и шоколад"
 ---
 
-![Чийзкейк с банан и шоколад](/bulgarian-cuisine/images/chiyzkeyk-s-banan-i-shokolad.png)
+![Чийзкейк с банан и шоколад](/images/chiyzkeyk-s-banan-i-shokolad.png)
 
 Форма 24 см.
 

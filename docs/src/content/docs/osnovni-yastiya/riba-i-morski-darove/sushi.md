@@ -2,7 +2,7 @@
 title: "Суши"
 ---
 
-![Суши](/bulgarian-cuisine/images/sushi.png)
+![Суши](/images/sushi.png)
 
 ## Съставки
 

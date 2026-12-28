@@ -2,7 +2,7 @@
 title: "Рози от ябълки и бутертесто"
 ---
 
-![Рози от ябълки и бутертесто](/bulgarian-cuisine/images/rozi-ot-yabalki-i-butertesto.png)
+![Рози от ябълки и бутертесто](/images/rozi-ot-yabalki-i-butertesto.png)
 
 ## Съставки
 

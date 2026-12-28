@@ -2,7 +2,7 @@
 title: "Американски бисквити с шоколад"
 ---
 
-![Американски бисквити с шоколад](/bulgarian-cuisine/images/amerikanski-biskviti-s-shokolad.png)
+![Американски бисквити с шоколад](/images/amerikanski-biskviti-s-shokolad.png)
 
 ## Съставки
 

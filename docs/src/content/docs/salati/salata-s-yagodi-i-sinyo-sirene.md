@@ -2,7 +2,7 @@
 title: "Салата с ягоди и синьо сирене"
 ---
 
-![Салата с ягоди и синьо сирене](/bulgarian-cuisine/images/salata-s-yagodi-i-sinyo-sirene.png)
+![Салата с ягоди и синьо сирене](/images/salata-s-yagodi-i-sinyo-sirene.png)
 
 ## Съставки
 

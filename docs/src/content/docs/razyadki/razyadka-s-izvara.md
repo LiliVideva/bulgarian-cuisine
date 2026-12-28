@@ -2,7 +2,7 @@
 title: "Разядка с извара"
 ---
 
-![Разядка с извара](/bulgarian-cuisine/images/razyadka-s-izvara.png)
+![Разядка с извара](/images/razyadka-s-izvara.png)
 
 ## Съставки
 

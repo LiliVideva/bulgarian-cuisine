@@ -2,7 +2,7 @@
 title: "Магданозени кюфтета"
 ---
 
-![Магданозени кюфтета](/bulgarian-cuisine/images/magdanozeni-kyufteta.png)
+![Магданозени кюфтета](/images/magdanozeni-kyufteta.png)
 
 ## Съставки
 

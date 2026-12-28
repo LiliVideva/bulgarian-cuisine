@@ -2,7 +2,7 @@
 title: "Пресни картофи на фурна с чеснов сос"
 ---
 
-![Пресни картофи на фурна с чеснов сос](/bulgarian-cuisine/images/presni-kartofi-na-furna-s-chesnov-sos.png)
+![Пресни картофи на фурна с чеснов сос](/images/presni-kartofi-na-furna-s-chesnov-sos.png)
 
 ## Съставки
 

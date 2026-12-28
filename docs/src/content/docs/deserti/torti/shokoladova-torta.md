@@ -2,7 +2,7 @@
 title: "Шоколадова торта"
 ---
 
-![Шоколадова торта](/bulgarian-cuisine/images/shokoladova-torta.png)
+![Шоколадова торта](/images/shokoladova-torta.png)
 
 ### За блата
 

@@ -2,7 +2,7 @@
 title: "Баница със сирене"
 ---
 
-![Баница със сирене](/bulgarian-cuisine/images/banitsa-sas-sirene.png)
+![Баница със сирене](/images/banitsa-sas-sirene.png)
 
 ## Съставки
 

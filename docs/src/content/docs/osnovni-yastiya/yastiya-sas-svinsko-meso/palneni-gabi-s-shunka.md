@@ -2,7 +2,7 @@
 title: "Пълнени гъби с шунка"
 ---
 
-![Пълнени гъби с шунка](/bulgarian-cuisine/images/palneni-gabi-s-shunka.png)
+![Пълнени гъби с шунка](/images/palneni-gabi-s-shunka.png)
 
 ## Съставки
 

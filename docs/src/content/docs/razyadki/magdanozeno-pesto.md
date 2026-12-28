@@ -2,7 +2,7 @@
 title: "Магданозено песто"
 ---
 
-![Магданозено песто](/bulgarian-cuisine/images/magdanozeno-pesto.png)
+![Магданозено песто](/images/magdanozeno-pesto.png)
 
 ## Съставки
 

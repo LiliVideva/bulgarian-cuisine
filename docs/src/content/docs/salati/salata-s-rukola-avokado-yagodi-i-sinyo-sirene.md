@@ -2,7 +2,7 @@
 title: "Салата с рукола, авокадо, ягоди и синьо сирене"
 ---
 
-![Салата с рукола, авокадо, ягоди и синьо сирене](/bulgarian-cuisine/images/salata-s-rukola-avokado-yagodi-i-sinyo-sirene.png)
+![Салата с рукола, авокадо, ягоди и синьо сирене](/images/salata-s-rukola-avokado-yagodi-i-sinyo-sirene.png)
 
 ## Съставки
 

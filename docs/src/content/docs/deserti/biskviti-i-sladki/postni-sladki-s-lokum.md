@@ -2,7 +2,7 @@
 title: "Постни сладки с локум"
 ---
 
-![Постни сладки с локум](/bulgarian-cuisine/images/postni-sladki-s-lokum.png)
+![Постни сладки с локум](/images/postni-sladki-s-lokum.png)
 
 ## Съставки
 

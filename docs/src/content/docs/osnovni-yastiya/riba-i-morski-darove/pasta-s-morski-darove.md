@@ -2,7 +2,7 @@
 title: "Паста с морски дарове"
 ---
 
-![Паста с морски дарове](/bulgarian-cuisine/images/pasta-s-morski-darove.png)
+![Паста с морски дарове](/images/pasta-s-morski-darove.png)
 
 ## Съставки
 

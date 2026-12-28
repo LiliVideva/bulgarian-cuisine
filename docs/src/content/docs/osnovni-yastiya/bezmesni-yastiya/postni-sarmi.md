@@ -2,7 +2,7 @@
 title: "Постни сарми"
 ---
 
-![Постни сарми](/bulgarian-cuisine/images/postni-sarmi.png)
+![Постни сарми](/images/postni-sarmi.png)
 
 ## Съставки
 

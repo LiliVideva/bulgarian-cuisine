@@ -2,7 +2,7 @@
 title: "Печена кокошка с картофи"
 ---
 
-![Печена кокошка с картофи](/bulgarian-cuisine/images/pechena-kokoshka-s-kartofi.png)
+![Печена кокошка с картофи](/images/pechena-kokoshka-s-kartofi.png)
 
 ## Съставки
 

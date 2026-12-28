@@ -2,7 +2,7 @@
 title: "Питки"
 ---
 
-![Питки](/bulgarian-cuisine/images/pitki.png)
+![Питки](/images/pitki.png)
 
 ## Съставки
 

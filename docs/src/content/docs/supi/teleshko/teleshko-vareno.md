@@ -2,7 +2,7 @@
 title: "Телешко варено"
 ---
 
-![Телешко варено](/bulgarian-cuisine/images/teleshko-vareno.png)
+![Телешко варено](/images/teleshko-vareno.png)
 
 ## Съставки
 

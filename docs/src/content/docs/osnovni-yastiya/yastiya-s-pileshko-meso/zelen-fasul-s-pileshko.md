@@ -2,7 +2,7 @@
 title: "Зелен фасул с пилешко"
 ---
 
-![Зелен фасул с пилешко](/bulgarian-cuisine/images/zelen-fasul-s-pileshko.png)
+![Зелен фасул с пилешко](/images/zelen-fasul-s-pileshko.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Салата \"Капрезе\" с магданозено песто"
 ---
 
-![Салата "Капрезе" с магданозено песто](/bulgarian-cuisine/images/salata-kapreze-s-magdanozeno-pesto.png)
+![Салата "Капрезе" с магданозено песто](/images/salata-kapreze-s-magdanozeno-pesto.png)
 
 ## Съставки
 

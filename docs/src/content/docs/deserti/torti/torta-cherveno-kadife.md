@@ -2,7 +2,7 @@
 title: "Торта \"Червено кадифе\""
 ---
 
-![Торта Червено кадифе](/bulgarian-cuisine/images/torta-cherveno-kadife.png)
+![Торта Червено кадифе](/images/torta-cherveno-kadife.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Лимонов крем"
 ---
 
-![Лимонов крем](/bulgarian-cuisine/images/limonov-krem.png)
+![Лимонов крем](/images/limonov-krem.png)
 
 ## Съставки
 

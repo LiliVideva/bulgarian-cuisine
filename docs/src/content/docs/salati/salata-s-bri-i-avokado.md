@@ -2,7 +2,7 @@
 title: "Салата с Бри и авокадо"
 ---
 
-![Салата с Бри и авокадо](/bulgarian-cuisine/images/salata-s-bri-i-avokado.png)
+![Салата с Бри и авокадо](/images/salata-s-bri-i-avokado.png)
 
 ## Съставки
 

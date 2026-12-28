@@ -2,7 +2,7 @@
 title: "Кисело зеле с ориз"
 ---
 
-![Кисело зеле с ориз](/bulgarian-cuisine/images/kiselo-zele-s-oriz.png)
+![Кисело зеле с ориз](/images/kiselo-zele-s-oriz.png)
 
 ## Съставки
 

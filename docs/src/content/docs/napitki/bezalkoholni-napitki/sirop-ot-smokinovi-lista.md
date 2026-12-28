@@ -2,7 +2,7 @@
 title: "Сироп от смокинови листа"
 ---
 
-![Сироп от смокинови листа](/bulgarian-cuisine/images/sirop-ot-smokinovi-lista.png)
+![Сироп от смокинови листа](/images/sirop-ot-smokinovi-lista.png)
 
 ## Съставки
 

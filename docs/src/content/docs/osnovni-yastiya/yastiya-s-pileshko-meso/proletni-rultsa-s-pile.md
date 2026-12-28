@@ -2,7 +2,7 @@
 title: "Пролетни рулца с пиле"
 ---
 
-![Пролетни рулца с пиле](/bulgarian-cuisine/images/proletni-rultsa-s-pile.png)
+![Пролетни рулца с пиле](/images/proletni-rultsa-s-pile.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Брауни чийзкейк с малини"
 ---
 
-![Брауни чийзкейк с малини](/bulgarian-cuisine/images/brauni-chiyzkeyk-s-malini.png)
+![Брауни чийзкейк с малини](/images/brauni-chiyzkeyk-s-malini.png)
 
 ## Съставки
 

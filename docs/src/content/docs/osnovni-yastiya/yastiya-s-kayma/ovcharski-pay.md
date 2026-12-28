@@ -2,7 +2,7 @@
 title: "Овчарски пай"
 ---
 
-![Овчарски пай](/bulgarian-cuisine/images/ovcharski-pay.png)
+![Овчарски пай](/images/ovcharski-pay.png)
 
 ## Съставки
 

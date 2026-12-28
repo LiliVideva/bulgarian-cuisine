@@ -2,7 +2,7 @@
 title: "Мозък в масло"
 ---
 
-![Мозък в масло](/bulgarian-cuisine/images/mozak-v-maslo.png)
+![Мозък в масло](/images/mozak-v-maslo.png)
 
 ## Съставки
 

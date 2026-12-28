@@ -2,7 +2,7 @@
 title: "Пилешка супа"
 ---
 
-![Пилешка супа](/bulgarian-cuisine/images/pileshka-supa.png)
+![Пилешка супа](/images/pileshka-supa.png)
 
 ## Съставки
 

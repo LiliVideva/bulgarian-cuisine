@@ -2,7 +2,7 @@
 title: "Бисквити с три съставки"
 ---
 
-![Бисквити с три съставки](/bulgarian-cuisine/images/biskviti-s-tri-sastavki.png)
+![Бисквити с три съставки](/images/biskviti-s-tri-sastavki.png)
 
 ## Съставки
 

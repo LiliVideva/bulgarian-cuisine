@@ -2,7 +2,7 @@
 title: "Мъфини със сирене"
 ---
 
-![Мъфини със сирене](/bulgarian-cuisine/images/mafini-sas-sirene.png)
+![Мъфини със сирене](/images/mafini-sas-sirene.png)
 
 ## Съставки
 

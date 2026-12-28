@@ -2,7 +2,7 @@
 title: "Лятна салата с печени чушки"
 ---
 
-![Лятна салата с печени чушки](/bulgarian-cuisine/images/lyatna-salata-s-pecheni-chushki.png)
+![Лятна салата с печени чушки](/images/lyatna-salata-s-pecheni-chushki.png)
 
 ## Съставки
 

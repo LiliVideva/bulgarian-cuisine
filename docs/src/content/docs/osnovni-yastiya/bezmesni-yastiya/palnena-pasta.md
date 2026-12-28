@@ -2,7 +2,7 @@
 title: "Пълнена паста"
 ---
 
-![Пълнена паста](/bulgarian-cuisine/images/palnena-pasta.png)
+![Пълнена паста](/images/palnena-pasta.png)
 
 ## Съставки
 

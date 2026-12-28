@@ -2,7 +2,7 @@
 title: "Пилешки крилца на фурна"
 ---
 
-![Пилешки крилца на фурна](/bulgarian-cuisine/images/pileshki-kriltsa-na-furna.png)
+![Пилешки крилца на фурна](/images/pileshki-kriltsa-na-furna.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Наденица с картофи на фурна"
 ---
 
-![Наденица с картофи на фурна](/bulgarian-cuisine/images/nadenitsa-s-kartofi-na-furna.png)
+![Наденица с картофи на фурна](/images/nadenitsa-s-kartofi-na-furna.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Тиквеник"
 ---
 
-![Тиквеник](/bulgarian-cuisine/images/tikvenik.png)
+![Тиквеник](/images/tikvenik.png)
 
 ## Съставки
 

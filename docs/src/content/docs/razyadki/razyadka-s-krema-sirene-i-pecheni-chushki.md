@@ -2,7 +2,7 @@
 title: "Разядка с крема сирене и печени чушки"
 ---
 
-![Разядка с крема сирене и печени чушки](/bulgarian-cuisine/images/razyadka-s-krema-sirene-i-pecheni-chushki.png)
+![Разядка с крема сирене и печени чушки](/images/razyadka-s-krema-sirene-i-pecheni-chushki.png)
 
 ## Съставки
 

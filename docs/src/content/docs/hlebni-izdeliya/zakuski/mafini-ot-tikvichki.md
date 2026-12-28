@@ -2,7 +2,7 @@
 title: "Мъфини от тиквички"
 ---
 
-![Мъфини от тиквички](/bulgarian-cuisine/images/mafini-ot-tikvichki.png)
+![Мъфини от тиквички](/images/mafini-ot-tikvichki.png)
 
 ## Съставки
 

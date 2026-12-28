@@ -2,7 +2,7 @@
 title: "Кашкавал в кори за баница"
 ---
 
-![Кашкавал в кори за баница](/bulgarian-cuisine/images/kashkaval-v-kori-za-banitsa.png)
+![Кашкавал в кори за баница](/images/kashkaval-v-kori-za-banitsa.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Разядка с котидж сирене и чери домати"
 ---
 
-![Разядка с котидж сирене и чери домати](/bulgarian-cuisine/images/razyadka-s-kotidzh-sirene-i-cheri-domati.png)
+![Разядка с котидж сирене и чери домати](/images/razyadka-s-kotidzh-sirene-i-cheri-domati.png)
 
 ## Съставки
 

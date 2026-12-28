@@ -2,7 +2,7 @@
 title: "Гръцка салата"
 ---
 
-![Гръцка салата](/bulgarian-cuisine/images/gratska-salata.png)
+![Гръцка салата](/images/gratska-salata.png)
 
 ## Съставки
 

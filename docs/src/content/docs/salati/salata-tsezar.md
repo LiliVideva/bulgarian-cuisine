@@ -2,7 +2,7 @@
 title: "Салата \"Цезар\""
 ---
 
-![Салата "Цезар"](/bulgarian-cuisine/images/salata-tsezar.png)
+![Салата "Цезар"](/images/salata-tsezar.png)
 
 ## Съставки
 

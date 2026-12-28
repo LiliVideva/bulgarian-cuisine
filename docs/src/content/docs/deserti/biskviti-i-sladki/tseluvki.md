@@ -2,7 +2,7 @@
 title: "Целувки"
 ---
 
-![Целувки](/bulgarian-cuisine/images/tseluvki.png)
+![Целувки](/images/tseluvki.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Кашкавал пане"
 ---
 
-![Кашкавал пане](/bulgarian-cuisine/images/kashkaval-pane.png)
+![Кашкавал пане](/images/kashkaval-pane.png)
 
 ## Съставки
 

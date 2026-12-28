@@ -2,7 +2,7 @@
 title: "Бургери с дърпано свинско и карамелизиран лук"
 ---
 
-![Бургери с дърпано свинско и карамелизиран лук](/bulgarian-cuisine/images/burgeri-s-darpano-svinsko-i-karameliziran-luk.png)
+![Бургери с дърпано свинско и карамелизиран лук](/images/burgeri-s-darpano-svinsko-i-karameliziran-luk.png)
 
 ## Съставки
 

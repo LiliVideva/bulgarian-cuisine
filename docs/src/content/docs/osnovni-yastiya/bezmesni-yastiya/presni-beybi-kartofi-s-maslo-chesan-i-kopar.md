@@ -2,7 +2,7 @@
 title: "Пресни бейби картофи с масло, чесън и копър"
 ---
 
-![Пресни бейби картофи с масло, чесън и копър](/bulgarian-cuisine/images/presni-beybi-kartofi-s-maslo-chesan-i-kopar.png)
+![Пресни бейби картофи с масло, чесън и копър](/images/presni-beybi-kartofi-s-maslo-chesan-i-kopar.png)
 
 ## Съставки
 

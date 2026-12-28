@@ -2,7 +2,7 @@
 title: "Свински гърди с картофи"
 ---
 
-![Свински гърди с картофи](/bulgarian-cuisine/images/svinski-gardi-s-kartofi.png)
+![Свински гърди с картофи](/images/svinski-gardi-s-kartofi.png)
 
 ## Съставки
 

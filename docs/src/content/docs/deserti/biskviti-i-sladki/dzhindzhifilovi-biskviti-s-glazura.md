@@ -2,7 +2,7 @@
 title: "Джинджифилови бисквити с глазура"
 ---
 
-![Джинджифилови бисквити с глазура](/bulgarian-cuisine/images/dzhindzhifilovi-biskviti-s-glazura.png)
+![Джинджифилови бисквити с глазура](/images/dzhindzhifilovi-biskviti-s-glazura.png)
 
 ## Съставки
 

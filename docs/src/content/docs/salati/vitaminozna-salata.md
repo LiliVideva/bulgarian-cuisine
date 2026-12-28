@@ -2,7 +2,7 @@
 title: "Витаминозна салата"
 ---
 
-![Витаминозна салата](/bulgarian-cuisine/images/vitaminozna-salata.png)
+![Витаминозна салата](/images/vitaminozna-salata.png)
 
 ## Съставки
 

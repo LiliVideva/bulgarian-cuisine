@@ -4,7 +4,7 @@ install:
 	cd docs && npm install
 
 dev:
-	cd docs && npx astro dev --force
+	cd docs && SITE_BASE_PATH="" npx astro dev --force
 
 build:
 	cd docs && npm run build

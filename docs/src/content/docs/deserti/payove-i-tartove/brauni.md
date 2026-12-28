@@ -2,7 +2,7 @@
 title: "Брауни"
 ---
 
-![Брауни](/bulgarian-cuisine/images/brauni.png)
+![Брауни](/images/brauni.png)
 
 ## Съставки
 

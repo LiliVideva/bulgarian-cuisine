@@ -2,7 +2,7 @@
 title: "Спаначени кюфтета на фурна"
 ---
 
-![Спаначени кюфтета на фурна](/bulgarian-cuisine/images/spanacheni-kyufteta-na-furna.png)
+![Спаначени кюфтета на фурна](/images/spanacheni-kyufteta-na-furna.png)
 
 ## Съставки
 

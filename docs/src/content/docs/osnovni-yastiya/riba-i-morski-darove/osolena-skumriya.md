@@ -2,7 +2,7 @@
 title: "Осолена скумрия"
 ---
 
-![Осолена скумрия](/bulgarian-cuisine/images/osolena-skumriya.png)
+![Осолена скумрия](/images/osolena-skumriya.png)
 
 ## Съставки
 

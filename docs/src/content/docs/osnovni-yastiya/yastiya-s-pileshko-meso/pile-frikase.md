@@ -2,7 +2,7 @@
 title: "Пиле фрикасе"
 ---
 
-![Пиле фрикасе](/bulgarian-cuisine/images/pile-frikase.png)
+![Пиле фрикасе](/images/pile-frikase.png)
 
 ## Съставки
 

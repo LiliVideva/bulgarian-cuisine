@@ -2,7 +2,7 @@
 title: "Лазаня"
 ---
 
-![Лазаня](/bulgarian-cuisine/images/lazanya.png)
+![Лазаня](/images/lazanya.png)
 
 ## Съставки
 

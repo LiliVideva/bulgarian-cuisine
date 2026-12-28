@@ -2,7 +2,7 @@
 title: "Бананов хляб"
 ---
 
-![Бананов хляб](/bulgarian-cuisine/images/bananov-hlyab.png)
+![Бананов хляб](/images/bananov-hlyab.png)
 
 ## Съставки
 

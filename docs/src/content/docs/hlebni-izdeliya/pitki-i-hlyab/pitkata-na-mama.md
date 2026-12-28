@@ -2,7 +2,7 @@
 title: "Питката на мама"
 ---
 
-![Питката на мама](/bulgarian-cuisine/images/pitkata-na-mama.png)
+![Питката на мама](/images/pitkata-na-mama.png)
 
 ## Съставки
 

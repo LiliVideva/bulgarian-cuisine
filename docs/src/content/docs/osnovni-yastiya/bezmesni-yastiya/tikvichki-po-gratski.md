@@ -2,7 +2,7 @@
 title: "Тиквички по гръцки"
 ---
 
-![Тиквички по гръцки](/bulgarian-cuisine/images/tikvichki-po-gratski.png)
+![Тиквички по гръцки](/images/tikvichki-po-gratski.png)
 
 ## Съставки
 

@@ -2,7 +2,7 @@
 title: "Гъби с масло и кашкавал"
 ---
 
-![Гъби с масло и кашкавал](/bulgarian-cuisine/images/gabi-s-maslo-i-kashkaval.png)
+![Гъби с масло и кашкавал](/images/gabi-s-maslo-i-kashkaval.png)
 
 ## Съставки
 

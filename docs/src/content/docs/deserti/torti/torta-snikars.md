@@ -2,7 +2,7 @@
 title: "Торта \"Сникърс\""
 ---
 
-![Торта Сникърс](/bulgarian-cuisine/images/torta-snikars.png)
+![Торта Сникърс](/images/torta-snikars.png)
 
 ## Съставки
 

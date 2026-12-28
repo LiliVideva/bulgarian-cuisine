@@ -2,7 +2,7 @@
 title: "Селско Капрезе"
 ---
 
-![Селско Капрезе](/bulgarian-cuisine/images/selsko-kapreze.png)
+![Селско Капрезе](/images/selsko-kapreze.png)
 
 ## Съставки
 

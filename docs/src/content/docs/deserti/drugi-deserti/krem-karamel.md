@@ -2,7 +2,7 @@
 title: "Крем карамел"
 ---
 
-![Крем карамел](/bulgarian-cuisine/images/krem-karamel.png)
+![Крем карамел](/images/krem-karamel.png)
 
 ## Съставки
 

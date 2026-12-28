@@ -2,7 +2,7 @@
 title: "Печена кокошка с картофено пюре"
 ---
 
-![Печена кокошка с картофено пюре](/bulgarian-cuisine/images/pechena-kokoshka-s-kartofeno-pyure.png)
+![Печена кокошка с картофено пюре](/images/pechena-kokoshka-s-kartofeno-pyure.png)
 
 ## Съставки
 

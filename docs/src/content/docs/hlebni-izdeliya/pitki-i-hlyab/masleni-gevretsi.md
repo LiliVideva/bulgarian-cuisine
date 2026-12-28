@@ -2,7 +2,7 @@
 title: "Маслени гевреци"
 ---
 
-![Маслени гевреци](/bulgarian-cuisine/images/masleni-gevretsi.png)
+![Маслени гевреци](/images/masleni-gevretsi.png)
 
 ## Съставки
 

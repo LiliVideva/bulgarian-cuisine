@@ -2,7 +2,7 @@
 title: "Торта \"Ягода-Банан\""
 ---
 
-![Торта Ягода-Банан](/bulgarian-cuisine/images/torta-yagoda-banan.png)
+![Торта Ягода-Банан](/images/torta-yagoda-banan.png)
 
 ## Съставки
 

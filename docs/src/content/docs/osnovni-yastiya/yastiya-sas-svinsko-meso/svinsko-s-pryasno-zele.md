@@ -2,7 +2,7 @@
 title: "Свинско с прясно зеле"
 ---
 
-![Свинско с прясно зеле](/bulgarian-cuisine/images/svinsko-s-pryasno-zele.png)
+![Свинско с прясно зеле](/images/svinsko-s-pryasno-zele.png)
 
 ## Съставки
 

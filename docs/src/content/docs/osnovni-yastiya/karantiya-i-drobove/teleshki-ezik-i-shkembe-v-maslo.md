@@ -2,7 +2,7 @@
 title: "Телешки език и шкембе в масло"
 ---
 
-![Телешки език и шкембе в масло](/bulgarian-cuisine/images/teleshki-ezik-i-shkembe-v-maslo.png)
+![Телешки език и шкембе в масло](/images/teleshki-ezik-i-shkembe-v-maslo.png)
 
 ## Съставки
 
