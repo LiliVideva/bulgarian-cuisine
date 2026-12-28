@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { satteri } from '@astrojs/markdown-satteri';
 import { remarkRebaseImages } from './src/plugins/remark-rebase-images.mjs';
 
 const base = process.env.SITE_BASE_PATH ?? '/bulgarian-cuisine';
@@ -8,7 +9,7 @@ export default defineConfig({
   site: 'https://lilivideva.github.io',
   base,
   markdown: {
-    remarkPlugins: [remarkRebaseImages(base)],
+    processor: satteri({ mdastPlugins: [remarkRebaseImages(base)] }),
   },
   outDir: './dist',
   integrations: [
