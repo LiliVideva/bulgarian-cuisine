@@ -1,23 +1,22 @@
 /**
- * Remark plugin: prepend the site base path to absolute image URLs in markdown.
+ * Sätteri mdast plugin: prepend the site base path to absolute image/link URLs.
  * Needed because Astro's `base` config does not rewrite plain markdown image paths.
+ * Uses ctx.setProperty because Sätteri nodes are backed by a Rust arena.
  */
 export function remarkRebaseImages(base) {
-  return () => (tree) => {
-    if (!base || base === '/') return;
-    const trimmed = base.replace(/\/$/, '');
-
-    tree.children?.forEach(visit);
-
-    function visit(node) {
-      if (node.type === 'image' && node.url?.startsWith('/')) {
-        node.url = trimmed + node.url;
+  if (!base || base === '/') return false;
+  const trimmed = base.replace(/\/$/, '');
+  return {
+    name: 'rebase-images',
+    image(node, ctx) {
+      if (node.url?.startsWith('/')) {
+        ctx.setProperty(node, 'url', trimmed + node.url);
       }
-      if (node.type === 'link' && node.url?.startsWith('/')) {
-        node.url = trimmed + node.url;
-        node.children?.forEach(visit);
+    },
+    link(node, ctx) {
+      if (node.url?.startsWith('/')) {
+        ctx.setProperty(node, 'url', trimmed + node.url);
       }
-      if (node.children) node.children.forEach(visit);
-    }
+    },
   };
 }
