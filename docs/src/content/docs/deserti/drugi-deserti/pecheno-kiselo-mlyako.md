@@ -2,6 +2,8 @@
 title: "Печено кисело мляко (Baked Yoghurt)"
 ---
 
+![Печено кисело мляко (Baked Yoghurt)](/images/pecheno-kiselo-mlyako.png)
+
 ## Съставки
 
 - 400 гр. пълномаслено кисело мляко (4.5% или повече)
