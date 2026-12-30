@@ -1,8 +1,7 @@
 ---
 title: "Мозък в масло"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Мозък в масло](/images/mozak-v-maslo.png)
 
 ## Съставки
 
@@ -12,6 +11,8 @@ title: "Мозък в масло"
 - сол
 - черен пипер
 - червен пипер
+
+![Мозък в масло](/images/mozak-v-maslo.png)
 
 ## Приготвяне
 
@@ -23,7 +24,3 @@ title: "Мозък в масло"
 6. Запържете по 2 мин. от всяка страна.
 7. Извадете и полейте с малко от мазнината от тигана.
 8. Сервирайте задължително топъл.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

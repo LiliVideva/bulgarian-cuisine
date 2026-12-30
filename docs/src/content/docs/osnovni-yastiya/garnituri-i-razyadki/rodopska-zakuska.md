@@ -1,8 +1,7 @@
 ---
 title: "Родопска закуска"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Родопска закуска](/images/rodopska-zakuska.png)
 
 ## Съставки
 
@@ -18,12 +17,10 @@ title: "Родопска закуска"
 - 1 ч.л. черен пипер
 - 1 ч.л. чубрица
 
+![Родопска закуска](/images/rodopska-zakuska.png)
+
 ## Приготвяне
 
 1. Смелете орехите, пресовайте чесъна, нарежете магданоза и наренде яйцата.
 2. Смесете всичко с изварата и майонезата в купа.
 3. Разбъркайте добре.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

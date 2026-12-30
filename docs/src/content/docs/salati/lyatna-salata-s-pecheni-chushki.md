@@ -1,8 +1,7 @@
 ---
 title: "Лятна салата с печени чушки"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Лятна салата с печени чушки](/images/lyatna-salata-s-pecheni-chushki.png)
 
 ## Съставки
 
@@ -17,13 +16,11 @@ title: "Лятна салата с печени чушки"
 - оцет
 - зехтин
 
+![Лятна салата с печени чушки](/images/lyatna-salata-s-pecheni-chushki.png)
+
 ## Приготвяне
 
 1. Нарежете краставиците и доматите.
 2. Добавете нарязаните печени чушки, зелен лук, магданоз и маслините.
 3. Овкусете със сол, оцет и зехтин и разбъркайте.
 4. Натрошете сиренето върху салатата.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

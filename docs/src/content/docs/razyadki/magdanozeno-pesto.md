@@ -1,8 +1,7 @@
 ---
 title: "Магданозено песто"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Магданозено песто](/images/magdanozeno-pesto.png)
 
 ## Съставки
 
@@ -13,10 +12,8 @@ title: "Магданозено песто"
 - 150 мл. зехтин
 - 1 ч.л. сол
 
+![Магданозено песто](/images/magdanozeno-pesto.png)
+
 ## Приготвяне
 
 1. Сложете всички съставки в чопър и пасирайте.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

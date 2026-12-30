@@ -1,8 +1,7 @@
 ---
 title: "Разядка с крема сирене и печени чушки"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Разядка с крема сирене и печени чушки](/images/razyadka-s-krema-sirene-i-pecheni-chushki.png)
 
 ## Съставки
 
@@ -13,10 +12,8 @@ title: "Разядка с крема сирене и печени чушки"
 - 1/2 ч.л. сол
 - 1/2 ч.л. черен пипер
 
+![Разядка с крема сирене и печени чушки](/images/razyadka-s-krema-sirene-i-pecheni-chushki.png)
+
 ## Приготвяне
 
 1. Сложете всички съставки в чопър и пасирайте.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

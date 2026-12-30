@@ -1,8 +1,7 @@
 ---
 title: "Маслинова паста"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Маслинова паста](/images/maslinova-pasta.png)
 
 ## Съставки
 
@@ -12,11 +11,9 @@ title: "Маслинова паста"
 - 2 скилидки чесън
 - 10 листа босилек
 
+![Маслинова паста](/images/maslinova-pasta.png)
+
 ## Приготвяне
 
 1. Обезсолете маслините в хладка вода за 2 часа, след това отцедете.
 2. Сложете всички продукти в блендер и пасирайте до паста.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

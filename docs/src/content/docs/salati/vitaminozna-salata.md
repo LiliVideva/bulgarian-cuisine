@@ -1,8 +1,7 @@
 ---
 title: "Витаминозна салата"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Витаминозна салата](/images/vitaminozna-salata.png)
 
 ## Съставки
 
@@ -17,12 +16,10 @@ title: "Витаминозна салата"
 - зехтин
 - сол
 
+![Витаминозна салата](/images/vitaminozna-salata.png)
+
 ## Приготвяне
 
 1. Обелете и рендосайте цвеклото, ряпата, алабаша, морковите и ябълката.
 2. Добавете ситно нарязания магданоз и семената.
 3. Овкусете с лимонов сок, сол и зехтин.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

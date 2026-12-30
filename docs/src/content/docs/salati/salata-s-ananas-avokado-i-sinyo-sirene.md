@@ -1,8 +1,7 @@
 ---
 title: "Салата с ананас, авокадо и синьо сирене"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Салата с ананас, авокадо и синьо сирене](/images/salata-s-ananas-avokado-i-sinyo-sirene.png)
 
 ## Съставки
 
@@ -18,12 +17,10 @@ title: "Салата с ананас, авокадо и синьо сирене"
 - 200 гр. синьо сирене
 - сол, лимон, зехтин
 
+![Салата с ананас, авокадо и синьо сирене](/images/salata-s-ananas-avokado-i-sinyo-sirene.png)
+
 ## Приготвяне
 
 1. Нарежете всички продукти и сложете в купа.
 2. Овкусете със сол, лимонов сок и зехтин. Разбъркайте.
 3. Натрошете синьото сирене отгоре.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

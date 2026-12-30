@@ -162,3 +162,41 @@ header.header starlight-theme-select select {
 .sl-markdown-content ul li::marker {
   color: var(--sl-color-accent);
 }
+
+
+/* ── Collapsible recipe photo ───────────────────────────────────── */
+.sl-markdown-content details.recipe-photo {
+  border: 1px solid var(--sl-color-gray-6);
+  border-radius: 0.5rem;
+  margin-block: 1.25rem;
+  overflow: hidden;
+}
+
+.sl-markdown-content details.recipe-photo > summary {
+  cursor: pointer;
+  padding: 0.5rem 0.75rem;
+  font-size: var(--sl-text-sm);
+  font-weight: 500;
+  color: var(--sl-color-gray-2);
+  user-select: none;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sl-markdown-content details.recipe-photo > summary::before {
+  content: '\25B6';
+  font-size: 0.6em;
+  transition: transform 0.15s ease;
+}
+
+.sl-markdown-content details.recipe-photo[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.sl-markdown-content details.recipe-photo img {
+  margin-block: 0;
+  border-radius: 0 0 0.5rem 0.5rem;
+  box-shadow: none;
+}

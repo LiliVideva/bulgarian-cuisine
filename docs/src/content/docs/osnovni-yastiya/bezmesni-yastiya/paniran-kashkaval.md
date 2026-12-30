@@ -1,8 +1,7 @@
 ---
 title: "Паниран кашкавал"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Паниран кашкавал](/images/paniran-kashkaval.png)
 
 ## Съставки
 
@@ -12,6 +11,8 @@ title: "Паниран кашкавал"
 - галета
 - олио
 - сол
+
+![Паниран кашкавал](/images/paniran-kashkaval.png)
 
 ## Приготвяне
 
@@ -24,7 +25,3 @@ title: "Паниран кашкавал"
 7. Извадете върху домакинска хартия.
 
 > Замразяването и двойното потапяне в яйце са ключови — предотвратяват разтичането на кашкавала в тигана.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

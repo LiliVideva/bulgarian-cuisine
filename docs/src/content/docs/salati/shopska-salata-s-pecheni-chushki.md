@@ -1,8 +1,7 @@
 ---
 title: "Шопска салата с печени чушки"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Шопска салата с печени чушки](/images/shopska-salata-s-pecheni-chushki.png)
 
 ## Съставки
 
@@ -14,12 +13,10 @@ title: "Шопска салата с печени чушки"
 - 200 гр. сирене
 - олио, оцет, сол
 
+![Шопска салата с печени чушки](/images/shopska-salata-s-pecheni-chushki.png)
+
 ## Приготвяне
 
 1. Нарежете зеленчуците и сложете в купа.
 2. Овкусете със сол, олио и оцет.
 3. Натрошете сиренето отгоре.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

@@ -1,14 +1,15 @@
 ---
 title: "Чипс от кейл"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Чипс от кейл](/images/chips-ot-keyl.png)
 
 ## Съставки
 
 - кейл
 - зехтин
 - сол, черен пипер
+
+![Чипс от кейл](/images/chips-ot-keyl.png)
 
 ## Приготвяне
 
@@ -18,7 +19,3 @@ title: "Чипс от кейл"
 4. Печете на 150°С с вентилатор около 15 мин.
 
 > Следете по цвят — не бива да потъмняват твърде много, иначе горчат. Листата трябва да останат зелени.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

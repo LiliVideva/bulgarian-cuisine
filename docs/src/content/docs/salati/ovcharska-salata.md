@@ -1,8 +1,7 @@
 ---
 title: "Овчарска салата"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Овчарска салата](/images/ovcharska-salata.png)
 
 ## Съставки
 
@@ -18,11 +17,9 @@ title: "Овчарска салата"
 - 3 бр. варени яйца
 - сол, оцет, зехтин
 
+![Овчарска салата](/images/ovcharska-salata.png)
+
 ## Приготвяне
 
 1. Нарежете всички продукти и сложете в купа.
 2. Овкусете със сол, оцет и зехтин.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

@@ -1,8 +1,7 @@
 ---
 title: "Салата с авокадо, яйца и сушени боровинки"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Салата с авокадо, яйца и сушени боровинки](/images/salata-s-avokado-yaytsa-i-susheni-borovinki.png)
 
 ## Съставки
 
@@ -20,13 +19,11 @@ title: "Салата с авокадо, яйца и сушени боровин�
 - 1/2 бр. лимон
 - сол, зехтин
 
+![Салата с авокадо, яйца и сушени боровинки](/images/salata-s-avokado-yaytsa-i-susheni-borovinki.png)
+
 ## Приготвяне
 
 1. Сварете яйцата.
 2. Нарежете всички продукти и сложете в купа.
 3. Овкусете със сол, лимонов сок и зехтин.
 4. Поръсете с настърган пармезан.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

@@ -1,8 +1,7 @@
 ---
 title: "Катък с печени чушки"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Катък с печени чушки](/images/katak-s-pecheni-chushki.png)
 
 ## Съставки
 
@@ -13,12 +12,10 @@ title: "Катък с печени чушки"
 - 2 скилидки чесън
 - сол
 
+![Катък с печени чушки](/images/katak-s-pecheni-chushki.png)
+
 ## Приготвяне
 
 1. Смесете цеденото кисело мляко с майонезата.
 2. Добавете натрошеното сирене, пресования чесън и сол на вкус.
 3. Прибавете печените чушки нарязани на не много ситно парчета.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen

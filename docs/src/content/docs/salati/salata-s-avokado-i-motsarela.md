@@ -1,8 +1,7 @@
 ---
 title: "Салата с авокадо и моцарела"
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
-
-![Салата с авокадо и моцарела](/images/salata-s-avokado-i-motsarela.png)
 
 ## Съставки
 
@@ -13,12 +12,10 @@ title: "Салата с авокадо и моцарела"
 - лимон
 - зехтин
 
+![Салата с авокадо и моцарела](/images/salata-s-avokado-i-motsarela.png)
+
 ## Приготвяне
 
 1. Обелете и нарежете авокадото на кубчета.
 2. Накъсайте моцарелата.
 3. Овкусете със сол, шарен пипер, лимонов сок и зехтин.
-
-## Източник
-
-https://www.instagram.com/asyadoktorovakitchen
