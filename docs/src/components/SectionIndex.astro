@@ -62,6 +62,15 @@ const SUBDIR_LABELS: Record<string, string> = {
   'agneshko':                   'Супи с агнешко',
   'teleshko':                   'Супи с телешко',
   'riba':                       'Супи с риба',
+  'avokado':                    'Салати с авокадо',
+  'drugi':                      'Други салати',
+  'kapreze':                    'Капрезе',
+  'klasicheski':                'Класически салати',
+  'plodove-i-sirene':           'Плодове и сирене',
+  's-riba':                     'Салати с риба',
+  'zeleni':                     'Зелени салати',
+  'garnituri':                  'Гарнитури',
+  'razyadki-i-dipove':          'Разядки и дипове',
 };
 
 function humanize(slug: string) {
@@ -91,7 +100,7 @@ for (const { entry, cls } of entriesWithClass) {
       <img src={image} alt={imageAlt ?? ''} />
     </div>
   )}
-  {!image && [...groupsWithClass.entries()].map(([groupKey, items]) => (
+  {[...groupsWithClass.entries()].map(([groupKey, items]) => (
     <div class="group">
       {groupKey !== '__root__' && (
         <div class="group-heading">{humanize(groupKey)}</div>
