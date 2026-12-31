@@ -6,6 +6,7 @@ const source: string | undefined = (entry.data as Record<string, unknown>).sourc
 <h1 id="_top">{entry.data.title}</h1>
 {source && (
   <p class="recipe-source-subtitle">
+    <span class="source-label">Източник:</span>{' '}
     {source.startsWith('http') ? (
       <a href={source} target="_blank" rel="noopener noreferrer">{source}</a>
     ) : source}
@@ -30,8 +31,11 @@ const source: string | undefined = (entry.data as Record<string, unknown>).sourc
     color: var(--sl-color-gray-3);
   }
 
-  .recipe-source-subtitle a {
-    color: inherit;
+  .source-label {
+    font-weight: 600;
+  }
+
+  .recipe-source-subtitle a {    color: inherit;
     text-decoration: none;
   }
 
