@@ -5,7 +5,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 
 ## Съставки
 
-За картофеното пюре:
+### За картофеното пюре
 
 - 2 кг. картофи
 - 100 гр. масло
@@ -15,7 +15,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 - 1/2 ч.л. индийско орехче
 - 100 гр. кашкавал
 
-За плънката:
+### За плънката
 
 - 1.2 кг. кайма смес
 - 1-2 глави лук

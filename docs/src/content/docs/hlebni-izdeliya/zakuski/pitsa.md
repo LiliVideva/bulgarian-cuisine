@@ -5,7 +5,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 
 ## Съставки
 
-За тестото:
+### За тестото
 
 - 500 гр. брашно
 - 7 гр. суха мая (1 пак.)
@@ -14,7 +14,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 - 1.5 ч.л. сол
 - 30 гр. зехтин
 
-За соса:
+### За соса
 
 - 500 гр. пасирани домати
 - 1/2 глава лук
@@ -25,7 +25,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 - риган
 - олио
 
-За плънката (по избор):
+### За плънката (по избор)
 
 - салам
 - крема сирене

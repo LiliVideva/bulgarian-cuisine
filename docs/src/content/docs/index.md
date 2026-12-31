@@ -4,10 +4,10 @@ description: Рецепти за всеки повод — десерти, ос�
 template: splash
 hero:
   title: Българска Кухня
-  tagline: Рецепти, събрани с любов. Търси по категория или използвай търсачката.
+  tagline: Рецепти, събрани с любов.
   actions:
     - text: Разгледай рецептите
-      link: /bulgarian-cuisine/deserti/
+      link: /salati/
       icon: right-arrow
       variant: primary
 ---

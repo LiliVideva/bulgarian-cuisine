@@ -1,6 +1,6 @@
 ---
 title: "Разядка с печени чушки и крема сирене"
-source: Домашна рецепта
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
 
 ## Съставки

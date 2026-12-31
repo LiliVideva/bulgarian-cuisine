@@ -8,7 +8,7 @@ source: 'https://www.instagram.com/asyadoktorovakitchen'
 
 ## Съставки
 
-За крем карамела:
+### За крем карамела
 
 - 200 гр. захар (за карамелизиране)
 - 800 мл. прясно мляко
@@ -16,7 +16,7 @@ source: 'https://www.instagram.com/asyadoktorovakitchen'
 - 300 гр. захар
 - 2 бр. ванилия
 
-За блата:
+### За блата
 
 - 1 бр. яйце
 - 200 мл. прясно мляко

@@ -7,7 +7,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 
 - 2 кг. пилешки крилца
 
-За маринатата:
+### За маринатата
 
 - 300 гр. кисело мляко
 - 2 с.л. горчица

@@ -1,6 +1,6 @@
 ---
 title: "Черешов пай"
-source: Домашна рецепта
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
 
 ## Съставки

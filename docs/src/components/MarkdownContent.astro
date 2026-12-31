@@ -7,13 +7,6 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 {isSplash ? (
   <div class="splash-content">
     <div class="card-grid">
-      <a href={`${base}/supi/`} class="card card-1">
-        <div class="card-icon">🍜</div>
-        <div class="card-body">
-          <div class="card-title">Супи</div>
-          <div class="card-desc">Месни и постни супи — топли, сити и ароматни.</div>
-        </div>
-      </a>
       <a href={`${base}/salati/`} class="card card-2">
         <div class="card-icon">🥗</div>
         <div class="card-body">
@@ -26,6 +19,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <div class="card-body">
           <div class="card-title">Разядки</div>
           <div class="card-desc">Разядки, пасти и дипове за предястие.</div>
+        </div>
+      </a>
+      <a href={`${base}/supi/`} class="card card-1">
+        <div class="card-icon">🍜</div>
+        <div class="card-body">
+          <div class="card-title">Супи</div>
+          <div class="card-desc">Месни и постни супи — топли, сити и ароматни.</div>
         </div>
       </a>
       <a href={`${base}/osnovni-yastiya/`} class="card card-4">

@@ -1,6 +1,6 @@
 ---
 title: "Свинско с картофи и гъби в гювеч"
-source: Домашна рецепта
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
 
 ## Съставки

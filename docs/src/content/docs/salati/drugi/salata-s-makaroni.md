@@ -16,7 +16,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 - сол
 - черен или шарен пипер
 
-За соса:
+### За соса
 
 - 6 с.л. майонеза
 - 6 с.л. кисело мляко

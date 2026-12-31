@@ -5,7 +5,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 
 ## Съставки
 
-За блата:
+### За блата
 
 - 3 бр. яйца
 - 350 гр. брашно
@@ -17,7 +17,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 - 300 мл. кефир
 - червена течна сладкарска боя
 
-За крема:
+### За крема
 
 - 500 мл. течна сладкарска сметана (студена)
 - 300 гр. пудра захар

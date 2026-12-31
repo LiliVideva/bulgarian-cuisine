@@ -1,6 +1,6 @@
 ---
 title: "Пълнени чушки"
-source: Домашна рецепта
+source: "https://www.instagram.com/asyadoktorovakitchen"
 ---
 
 ## Съставки

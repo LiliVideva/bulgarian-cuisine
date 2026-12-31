@@ -18,7 +18,7 @@ source: "https://www.instagram.com/asyadoktorovakitchen"
 - брашно за овалване
 - олио
 
-За соса:
+### За соса
 
 - 1 коф. кисело мляко
 - 1/4 вр. копър
